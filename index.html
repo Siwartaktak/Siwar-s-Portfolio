@@ -1,26 +1,20 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <title>Siwar Taktak | Computer Science Engineer</title>
-  <meta name="description" content="Portfolio of Siwar Taktak, Computer Science Engineer working across software engineering, data science, and artificial intelligence.">
-  <meta name="author" content="Siwar Taktak">
-
-  <link rel="icon" href="assets/img/favicon.png">
-
-  <!-- Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
-
-  <!-- Bootstrap -->
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
-
-  <style>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title data-i18n="meta.title">Siwar Taktak | Computer Science Engineer</title>
+<meta content="Portfolio of Siwar Taktak, Computer Science Engineer working across software engineering, data science, and artificial intelligence." data-i18n-content="meta.description" name="description"/>
+<meta content="Siwar Taktak" name="author"/>
+<link href="assets/img/favicon.png" rel="icon"/>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Playfair+Display:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet"/>
+<style>
     :root {
       --green: #3c6849;
       --cream: #f7f3e0;
@@ -776,1015 +770,883 @@
         font-size: 2.55rem;
       }
     }
-  </style>
+  
+
+    /* Instant language switcher */
+    .language-switcher {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 4px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      background: rgba(255, 255, 255, .42);
+    }
+
+    .language-btn {
+      min-width: 38px;
+      padding: 6px 9px;
+      border: 0;
+      border-radius: 4px;
+      background: transparent;
+      color: var(--brown);
+      font: 700 .78rem "DM Sans", sans-serif;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .language-btn:hover,
+    .language-btn.active {
+      background: var(--green);
+      color: var(--cream);
+    }
+
+    .language-btn:focus-visible {
+      outline: 2px solid var(--brown);
+      outline-offset: 2px;
+    }
+
+    @media (max-width: 991px) {
+      .language-switcher { width: fit-content; }
+    }
+</style>
 </head>
-
 <body>
-
-  <!-- ================= HEADER ================= -->
-  <header class="site-header">
-    <nav class="navbar navbar-expand-lg container">
-      <a class="navbar-brand" href="#home">Why work with me<span>?</span></a>
-
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
-        data-bs-target="#mainNavbar" aria-controls="mainNavbar"
-        aria-expanded="false" aria-label="Toggle navigation">
-        <i class="bi bi-list"></i>
-      </button>
-
-      <div class="collapse navbar-collapse" id="mainNavbar">
-        <ul class="navbar-nav ms-auto align-items-lg-center">
-          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
-          <li class="nav-item"><a class="nav-link" href="#about">About Me</a></li>
-          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
-          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
-          <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
-          <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
-          <li class="nav-item"><a class="nav-link" href="#certifications">Certifications</a></li>
-          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
-        </ul>
-      </div>
-    </nav>
-  </header>
-
-  <main>
-
-    <!-- ================= HERO ================= -->
-    <section id="home" class="hero">
-      <div class="container">
-        <div class="row align-items-center g-5">
-
-          <div class="col-lg-7">
-            <div class="hero-content">
-
-              <div class="hero-kicker">Computer Science Engineer</div>
-
-              <h1>Siwar <span>Taktak</span></h1>
-
-              <p class="hero-description">
+<!-- ================= HEADER ================= -->
+<header class="site-header">
+<nav class="navbar navbar-expand-lg container">
+<a class="navbar-brand" data-i18n="nav.brand" href="#home">Why work with me<span>?</span></a>
+<button aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation" class="navbar-toggler" data-bs-target="#mainNavbar" data-bs-toggle="collapse" data-i18n-aria="nav.toggle" type="button">
+<i class="bi bi-list"></i>
+</button>
+<div class="collapse navbar-collapse" id="mainNavbar">
+<ul class="navbar-nav ms-auto align-items-lg-center">
+<li class="nav-item"><a class="nav-link" data-i18n="nav.home" href="#home">Home</a></li>
+<li class="nav-item"><a class="nav-link" data-i18n="nav.about" href="#about">About Me</a></li>
+<li class="nav-item"><a class="nav-link" data-i18n="nav.skills" href="#skills">Skills</a></li>
+<li class="nav-item"><a class="nav-link" data-i18n="nav.projects" href="#projects">Projects</a></li>
+<li class="nav-item"><a class="nav-link" data-i18n="nav.experience" href="#experience">Experience</a></li>
+<li class="nav-item"><a class="nav-link" data-i18n="nav.education" href="#education">Education</a></li>
+<li class="nav-item"><a class="nav-link" data-i18n="nav.certifications" href="#certifications">Certifications</a></li>
+<li class="nav-item"><a class="nav-link" data-i18n="nav.contact" href="#contact">Contact</a></li>
+</ul>
+<div aria-label="Choose language" class="language-switcher ms-lg-3 mt-3 mt-lg-0" role="group">
+<button aria-pressed="true" class="language-btn active" data-language="en" type="button">EN</button>
+<button aria-pressed="false" class="language-btn" data-language="de" type="button">DE</button>
+<button aria-pressed="false" class="language-btn" data-language="fr" type="button">FR</button>
+</div></div>
+</nav>
+</header>
+<main>
+<!-- ================= HERO ================= -->
+<section class="hero" id="home">
+<div class="container">
+<div class="row align-items-center g-5">
+<div class="col-lg-7">
+<div class="hero-content">
+<div class="hero-kicker" data-i18n="hero.kicker">Computer Science Engineer</div>
+<h1>Siwar <span>Taktak</span></h1>
+<p class="hero-description" data-i18n="hero.description">
                 I work at the intersection of software engineering, data science,
                 and artificial intelligence ; turning technical ideas into practical solutions.
               </p>
-
-              <div class="d-flex flex-wrap gap-3">
-                <a href="#projects" class="btn-main">
+<div class="d-flex flex-wrap gap-3">
+<a class="btn-main" data-i18n="hero.explore" href="#projects">
                   Explore my work <i class="bi bi-arrow-down-right"></i>
-                </a>
-
-                <a href="assets/img/Resume/Siwar_Taktak.pdf"
-                   class="btn-outline-main" target="_blank" rel="noopener">
+</a>
+<a class="btn-outline-main" data-i18n="hero.cv" href="assets/img/Resume/Siwar_Taktak.pdf" rel="noopener" target="_blank">
                   View CV <i class="bi bi-file-earmark-pdf"></i>
-                </a>
-              </div>
-
-              <p class="hero-location">
-                <i class="bi bi-geo-alt"></i>
+</a>
+</div>
+<p class="hero-location" data-i18n="hero.location">
+<i class="bi bi-geo-alt"></i>
                 Based in <strong>Germany</strong> · Open to junior opportunities across Germany and Europe.
               </p>
-
-            </div>
-          </div>
-
-          <div class="col-lg-5">
-            <div class="hero-image-wrap">
-              <img
-                src="assets/img/profile/gradu_siwar.jpeg"
-                class="hero-image"
-                alt="Siwar Taktak at her graduation"
-                loading="eager">
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= ABOUT ================= -->
-    <section id="about" class="section section-alt">
-      <div class="container">
-
-        <div class="section-heading">
-          <span class="section-eyebrow">A little about me</span>
-          <h2>About Me</h2>
-          <p>
+</div>
+</div>
+<div class="col-lg-5">
+<div class="hero-image-wrap">
+<img alt="Siwar Taktak at her graduation" class="hero-image" loading="eager" src="assets/img/profile/gradu_siwar.jpeg"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ================= ABOUT ================= -->
+<section class="section section-alt" id="about">
+<div class="container">
+<div class="section-heading">
+<span class="section-eyebrow" data-i18n="about.eyebrow">A little about me</span>
+<h2 data-i18n="about.title">About Me</h2>
+<p data-i18n="about.intro">
             A computer science engineer interested in building technology that is
             useful, thoughtful, and grounded in real-world needs.
           </p>
-        </div>
-
-        <div class="row align-items-center g-5">
-
-          <div class="col-lg-5">
-            <div class="about-photo-wrap">
-              <img
-                src="assets/img/profile/siwaar_gith2.jpeg"
-                class="about-photo"
-                alt="Siwar Taktak during her studies and technical journey"
-                loading="lazy">
-            </div>
-          </div>
-
-          <div class="col-lg-7 about-copy">
-
-            <p>
+</div>
+<div class="row align-items-center g-5">
+<div class="col-lg-5">
+<div class="about-photo-wrap">
+<img alt="Siwar Taktak during her studies and technical journey" class="about-photo" loading="lazy" src="assets/img/profile/siwaar_gith2.jpeg"/>
+</div>
+</div>
+<div class="col-lg-7 about-copy">
+<p data-i18n="about.paragraph1">
               I'm a communicative, empathetic and open person with strong social
               and emotional intelligence. I enjoy meeting new people, understanding
               different perspectives and working together with others.
             </p>
-
-            <p>
+<p data-i18n="about.paragraph2">
               I adapt quickly to new environments, take initiative when needed and
               genuinely enjoy learning new things. In everything I do, I bring a
               positive attitude, curiosity and flexibility.
             </p>
-
-            <div class="about-facts">
-
-              <div class="fact-item">
-                <i class="bi bi-mortarboard"></i>
-                <strong>Engineering Degree</strong>
-                <span>Computer Science</span>
-              </div>
-
-              <div class="fact-item">
-                <i class="bi bi-stars"></i>
-                <strong>Top 5%</strong>
-                <span>Class ranking</span>
-              </div>
-
-              <div class="fact-item">
-                <i class="bi bi-globe2"></i>
-                <strong>International</strong>
-                <span>Study experience in Germany</span>
-              </div>
-
-              <div class="fact-item">
-                <i class="bi bi-chat-dots"></i>
-                <strong>Multilingual</strong>
-                <span>Arabic, French, English,Turkish,German</span>
-              </div>
-
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= SKILLS ================= -->
-    <section id="skills" class="section">
-      <div class="container">
-
-        <div class="section-heading">
-          <span class="section-eyebrow">My technical toolkit</span>
-          <h2>Skills & Technologies</h2>
-          <p>
+<div class="about-facts">
+<div class="fact-item">
+<i class="bi bi-mortarboard"></i>
+<strong data-i18n="about.fact.degree">Engineering Degree</strong>
+<span data-i18n="about.fact.degreeSub">Computer Science</span>
+</div>
+<div class="fact-item">
+<i class="bi bi-stars"></i>
+<strong data-i18n="about.fact.rank">Top 5%</strong>
+<span data-i18n="about.fact.rankSub">Class ranking</span>
+</div>
+<div class="fact-item">
+<i class="bi bi-globe2"></i>
+<strong data-i18n="about.fact.international">International</strong>
+<span data-i18n="about.fact.internationalSub">Study experience in Germany</span>
+</div>
+<div class="fact-item">
+<i class="bi bi-chat-dots"></i>
+<strong data-i18n="about.fact.multilingual">Multilingual</strong>
+<span data-i18n="about.fact.multilingualSub">Arabic, French, English,Turkish,German</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ================= SKILLS ================= -->
+<section class="section" id="skills">
+<div class="container">
+<div class="section-heading">
+<span class="section-eyebrow" data-i18n="skills.eyebrow">My technical toolkit</span>
+<h2 data-i18n="skills.title">Skills &amp; Technologies</h2>
+<p data-i18n="skills.intro">
             Technologies and tools I have worked with across software development,
             data science, machine learning, and AI projects.
           </p>
-        </div>
-
-        <div class="row g-4">
-
-          <div class="col-md-6 col-lg-4">
-            <div class="skill-card">
-              <i class="bi bi-code-slash"></i>
-              <h3>Programming Languages</h3>
-              <div class="skill-tags">
-                <span>Python</span>
-                <span>Java</span>
-                <span>JavaScript</span>
-                <span>TypeScript</span>
-                <span>SQL</span>
-                <span>R</span>
-                <span>C++</span>
-                <span>HTML5</span>
-                <span>CSS3</span>
-                <span>Bash</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-md-6 col-lg-4">
-            <div class="skill-card">
-              <i class="bi bi-cpu"></i>
-              <h3>AI & Machine Learning</h3>
-              <div class="skill-tags">
-                <span>PyTorch</span>
-                <span>TensorFlow</span>
-                <span>Scikit-learn</span>
-                <span>Hugging Face</span>
-                <span>Transformers</span>
-                <span>BERT</span>
-                <span>BERTopic</span>
-                <span>NLP</span>
-                <span>Embeddings</span>
-                <span>Ollama</span>
-                <span>Pandas</span>
-                <span>NumPy</span>
-                <span>Model Evaluation</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-md-6 col-lg-4">
-            <div class="skill-card">
-              <i class="bi bi-diagram-3"></i>
-              <h3>Generative AI & Agentic Systems</h3>
-              <div class="skill-tags">
-                <span>LangChain</span>
-                <span>LangGraph</span>
-                <span>RAG</span>
-                <span>AI Agents</span>
-                <span>Prompt Engineering</span>
-                <span>Chroma</span>
-                <span>LLM Evaluation</span>
-                <span>AI Output Assessment</span>
-                <span>Workflow Design</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-md-6 col-lg-4">
-            <div class="skill-card">
-              <i class="bi bi-window"></i>
-              <h3>Frontend Development</h3>
-              <div class="skill-tags">
-                <span>Angular</span>
-                <span>Angular Material</span>
-                <span>TypeScript</span>
-                <span>JavaScript</span>
-                <span>HTML5</span>
-                <span>CSS3</span>
-                <span>Bootstrap</span>
-                <span>Streamlit</span>
-                <span>ApexCharts</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-md-6 col-lg-4">
-            <div class="skill-card">
-              <i class="bi bi-server"></i>
-              <h3>Backend & Databases</h3>
-              <div class="skill-tags">
-                <span>FastAPI</span>
-                <span>Spring Boot</span>
-                <span>Flask</span>
-                <span>REST APIs</span>
-                <span>PostgreSQL</span>
-                <span>Neon</span>
-                <span>SQLite</span>
-                <span>Appwrite</span>
-                <span>SQLAlchemy</span>
-                <span>JPA</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-md-6 col-lg-4">
-            <div class="skill-card">
-              <i class="bi bi-cloud-check"></i>
-              <h3>DevOps, MLOps & Tools</h3>
-              <div class="skill-tags">
-                <span>Docker</span>
-                <span>MLflow</span>
-                <span>Git</span>
-                <span>GitHub</span>
-                <span>GitLab</span>
-                <span>CI/CD</span>
-                <span>Prometheus</span>
-                <span>Grafana</span>
-                <span>Langfuse</span>
-                <span>Render</span>
-                <span>Netlify</span>
-                <span>Power BI</span>
-                <span>Jupyter</span>
-                <span>Postman</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-md-6 col-lg-4">
-            <div class="skill-card">
-              <i class="bi bi-clipboard-data"></i>
-              <h3>Data & Analytics</h3>
-              <div class="skill-tags">
-                <span>Data Analysis</span>
-                <span>Data Cleaning</span>
-                <span>Data Visualization</span>
-                <span>Statistical Analysis</span>
-                <span>Power BI</span>
-                <span>Feature Engineering</span>
-                <span>Clustering</span>
-                <span>Predictive Modeling</span>
-                <span>Model Validation</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-md-6 col-lg-4">
-            <div class="skill-card">
-              <i class="bi bi-people"></i>
-              <h3>Professional Skills</h3>
-              <div class="skill-tags">
-                <span>Communication</span>
-                <span>Collaboration</span>
-                <span>Adaptability</span>
-                <span>Critical Thinking</span>
-                <span>Problem-Solving</span>
-                <span>Analytical Thinking</span>
-                <span>Fast Learning</span>
-                <span>Empathy</span>
-              </div>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= PROJECTS ================= -->
-    <section id="projects" class="section section-alt">
-      <div class="container">
-
-        <div class="section-heading">
-          <span class="section-eyebrow">Selected work</span>
-          <h2>Projects</h2>
-          <p>
+</div>
+<div class="row g-4">
+<div class="col-md-6 col-lg-4">
+<div class="skill-card">
+<i class="bi bi-code-slash"></i>
+<h3 data-i18n="skills.category1">Programming Languages</h3>
+<div class="skill-tags">
+<span>Python</span>
+<span>Java</span>
+<span>JavaScript</span>
+<span>TypeScript</span>
+<span>SQL</span>
+<span>R</span>
+<span>C++</span>
+<span>HTML5</span>
+<span>CSS3</span>
+<span>Bash</span>
+</div>
+</div>
+</div>
+<div class="col-md-6 col-lg-4">
+<div class="skill-card">
+<i class="bi bi-cpu"></i>
+<h3 data-i18n="skills.category2">AI &amp; Machine Learning</h3>
+<div class="skill-tags">
+<span>PyTorch</span>
+<span>TensorFlow</span>
+<span>Scikit-learn</span>
+<span>Hugging Face</span>
+<span>Transformers</span>
+<span>BERT</span>
+<span>BERTopic</span>
+<span>NLP</span>
+<span>Embeddings</span>
+<span>Ollama</span>
+<span>Pandas</span>
+<span>NumPy</span>
+<span>Model Evaluation</span>
+</div>
+</div>
+</div>
+<div class="col-md-6 col-lg-4">
+<div class="skill-card">
+<i class="bi bi-diagram-3"></i>
+<h3 data-i18n="skills.category3">Generative AI &amp; Agentic Systems</h3>
+<div class="skill-tags">
+<span>LangChain</span>
+<span>LangGraph</span>
+<span>RAG</span>
+<span>AI Agents</span>
+<span>Prompt Engineering</span>
+<span>Chroma</span>
+<span>LLM Evaluation</span>
+<span>AI Output Assessment</span>
+<span>Workflow Design</span>
+</div>
+</div>
+</div>
+<div class="col-md-6 col-lg-4">
+<div class="skill-card">
+<i class="bi bi-window"></i>
+<h3 data-i18n="skills.category4">Frontend Development</h3>
+<div class="skill-tags">
+<span>Angular</span>
+<span>Angular Material</span>
+<span>TypeScript</span>
+<span>JavaScript</span>
+<span>HTML5</span>
+<span>CSS3</span>
+<span>Bootstrap</span>
+<span>Streamlit</span>
+<span>ApexCharts</span>
+</div>
+</div>
+</div>
+<div class="col-md-6 col-lg-4">
+<div class="skill-card">
+<i class="bi bi-server"></i>
+<h3 data-i18n="skills.category5">Backend &amp; Databases</h3>
+<div class="skill-tags">
+<span>FastAPI</span>
+<span>Spring Boot</span>
+<span>Flask</span>
+<span>REST APIs</span>
+<span>PostgreSQL</span>
+<span>Neon</span>
+<span>SQLite</span>
+<span>Appwrite</span>
+<span>SQLAlchemy</span>
+<span>JPA</span>
+</div>
+</div>
+</div>
+<div class="col-md-6 col-lg-4">
+<div class="skill-card">
+<i class="bi bi-cloud-check"></i>
+<h3 data-i18n="skills.category6">DevOps, MLOps &amp; Tools</h3>
+<div class="skill-tags">
+<span>Docker</span>
+<span>MLflow</span>
+<span>Git</span>
+<span>GitHub</span>
+<span>GitLab</span>
+<span>CI/CD</span>
+<span>Prometheus</span>
+<span>Grafana</span>
+<span>Langfuse</span>
+<span>Render</span>
+<span>Netlify</span>
+<span>Power BI</span>
+<span>Jupyter</span>
+<span>Postman</span>
+</div>
+</div>
+</div>
+<div class="col-md-6 col-lg-4">
+<div class="skill-card">
+<i class="bi bi-clipboard-data"></i>
+<h3 data-i18n="skills.category7">Data &amp; Analytics</h3>
+<div class="skill-tags">
+<span>Data Analysis</span>
+<span>Data Cleaning</span>
+<span>Data Visualization</span>
+<span>Statistical Analysis</span>
+<span>Power BI</span>
+<span>Feature Engineering</span>
+<span>Clustering</span>
+<span>Predictive Modeling</span>
+<span>Model Validation</span>
+</div>
+</div>
+</div>
+<div class="col-md-6 col-lg-4">
+<div class="skill-card">
+<i class="bi bi-people"></i>
+<h3 data-i18n="skills.category8">Professional Skills</h3>
+<div class="skill-tags">
+<span data-i18n="skills.soft1">Communication</span>
+<span data-i18n="skills.soft2">Collaboration</span>
+<span data-i18n="skills.soft3">Adaptability</span>
+<span data-i18n="skills.soft4">Critical Thinking</span>
+<span data-i18n="skills.soft5">Problem-Solving</span>
+<span data-i18n="skills.soft6">Analytical Thinking</span>
+<span data-i18n="skills.soft7">Fast Learning</span>
+<span data-i18n="skills.soft8">Empathy</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ================= PROJECTS ================= -->
+<section class="section section-alt" id="projects">
+<div class="container">
+<div class="section-heading">
+<span class="section-eyebrow" data-i18n="projects.eyebrow">Selected work</span>
+<h2 data-i18n="projects.title">Projects</h2>
+<p data-i18n="projects.intro">
             A selection of projects where I applied software engineering,
             data science, and AI to practical problems.
           </p>
-        </div>
-
-        <div class="row g-4">
-
-          <!-- Project 1 -->
-          <div class="col-lg-6">
-            <article class="project-card">
-
-              <img
-                src="https://images.unsplash.com/photo-1558655146-d09347e92766?auto=format&fit=crop&w=1200&q=85"
-                class="project-image"
-                alt="Creative analytics and visual trend research representing skincare trend intelligence"
-                loading="lazy">
-
-              <div class="project-content">
-                <span class="project-type">Professional project · Data Science & GenAI</span>
-                <h3>AI-Powered Skincare Trend Intelligence</h3>
-
-                <p class="project-description">
+</div>
+<div class="row g-4">
+<!-- Project 1 -->
+<div class="col-lg-6">
+<article class="project-card">
+<img alt="Creative analytics and visual trend research representing skincare trend intelligence" class="project-image" loading="lazy" src="https://images.unsplash.com/photo-1558655146-d09347e92766?auto=format&amp;fit=crop&amp;w=1200&amp;q=85"/>
+<div class="project-content">
+<span class="project-type" data-i18n="projects.type1">Professional project · Data Science &amp; GenAI</span>
+<h3 data-i18n="projects.title1">AI-Powered Skincare Trend Intelligence</h3>
+<p class="project-description" data-i18n="projects.description1">
                   An AI-powered solution designed to identify emerging skincare trends
                   from social media data and transform insights into structured,
                   actionable content strategies.
                 </p>
-
-                <ul class="project-points">
-                  <li>Analysed 110,246 social media posts and identified 64 topics using BERTopic, achieving a silhouette score of 0.783.</li>
-                  <li>Combined predictive modelling, RAG, and specialised AI-agent workflows; the peak-content prediction model achieved a ROC-AUC of 0.992.</li>
-                </ul>
-
-                <span class="private-project">
+<ul class="project-points">
+<li data-i18n="projects.point1">Analysed 110,246 social media posts and identified 64 topics using BERTopic, achieving a silhouette score of 0.783.</li>
+<li data-i18n="projects.point2">Combined predictive modelling, RAG, and specialised AI-agent workflows; the peak-content prediction model achieved a ROC-AUC of 0.992.</li>
+</ul>
+<span class="private-project" data-i18n="projects.private1">
                   Professional project. Source code is not publicly linked.
                 </span>
-              </div>
-            </article>
-          </div>
-
-          <!-- Project 2 -->
-          <div class="col-lg-6">
-            <article class="project-card">
-
-              <img
-                src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=1200&q=85"
-                class="project-image"
-                alt="Documents and professional workspace representing CV analysis and recruitment tools"
-                loading="lazy">
-
-              <div class="project-content">
-                <span class="project-type">NLP · Streamlit · Career Technology</span>
-                <h3>CV Tailor & Smart Rejection Analyzer</h3>
-
-                <p class="project-description">
+</div>
+</article>
+</div>
+<!-- Project 2 -->
+<div class="col-lg-6">
+<article class="project-card">
+<img alt="Documents and professional workspace representing CV analysis and recruitment tools" class="project-image" loading="lazy" src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&amp;fit=crop&amp;w=1200&amp;q=85"/>
+<div class="project-content">
+<span class="project-type" data-i18n="projects.type2">NLP · Streamlit · Career Technology</span>
+<h3 data-i18n="projects.title2">CV Tailor &amp; Smart Rejection Analyzer</h3>
+<p class="project-description" data-i18n="projects.description2">
                   Two NLP-powered tools that help job seekers tailor their CVs
                   to job descriptions and understand potential reasons behind
                   application rejections.
                 </p>
-
-                <ul class="project-points">
-                  <li>Built and deployed two Streamlit applications, reaching 300+ users and a 4.6/5 user rating.</li>
-                  <li>Implemented CV-job matching and rejection analysis features, with reported results of 85% and 78% respectively.</li>
-                </ul>
-
-                <a class="project-link"
-                   href="https://github.com/Siwartaktak/smart-cv-tailor-analyzer"
-                   target="_blank" rel="noopener">
+<ul class="project-points">
+<li data-i18n="projects.point3">Built and deployed two Streamlit applications, reaching 300+ users and a 4.6/5 user rating.</li>
+<li data-i18n="projects.point4">Implemented CV-job matching and rejection analysis features, with reported results of 85% and 78% respectively.</li>
+</ul>
+<a class="project-link" data-i18n="projects.source" href="https://github.com/Siwartaktak/smart-cv-tailor-analyzer" rel="noopener" target="_blank">
                   View source code <i class="bi bi-github"></i>
-                </a>
-              </div>
-            </article>
-          </div>
-
-          <!-- Project 3 -->
-          <div class="col-lg-6">
-            <article class="project-card">
-
-              <img
-                src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1200&q=85"
-                class="project-image"
-                alt="Team collaboration representing balanced student team formation"
-                loading="lazy">
-
-              <div class="project-content">
-                <span class="project-type">Professional project · Machine Learning</span>
-                <h3>Machine Learning for Balanced Student Teams</h3>
-
-                <p class="project-description">
+</a>
+</div>
+</article>
+</div>
+<!-- Project 3 -->
+<div class="col-lg-6">
+<article class="project-card">
+<img alt="Team collaboration representing balanced student team formation" class="project-image" loading="lazy" src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&amp;fit=crop&amp;w=1200&amp;q=85"/>
+<div class="project-content">
+<span class="project-type" data-i18n="projects.type3">Professional project · Machine Learning</span>
+<h3 data-i18n="projects.title3">Machine Learning for Balanced Student Teams</h3>
+<p class="project-description" data-i18n="projects.description3">
                   A machine learning project focused on forming balanced student
                   teams by considering academic performance, skills, learning
                   styles, and individual interests.
                 </p>
-
-                <ul class="project-points">
-                  <li>Applied K-Means and hierarchical clustering to support data-driven student team formation.</li>
-                  <li>Improved team balance by 35% and reduced the team formation process time by 60%.</li>
-                </ul>
-
-                <span class="private-project">
+<ul class="project-points">
+<li data-i18n="projects.point5">Applied K-Means and hierarchical clustering to support data-driven student team formation.</li>
+<li data-i18n="projects.point6">Improved team balance by 35% and reduced the team formation process time by 60%.</li>
+</ul>
+<span class="private-project" data-i18n="projects.private2">
                   Professional project. Source code is not publicly available.
                 </span>
-              </div>
-            </article>
-          </div>
-
-          <!-- Project 4 -->
-          <div class="col-lg-6">
-            <article class="project-card">
-
-              <img
-                src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1200&q=85"
-                class="project-image"
-                alt="People collaborating around a laptop representing an AI recruitment assistant"
-                loading="lazy">
-
-              <div class="project-content">
-                <span class="project-type">BERT · NLP · Agentic AI</span>
-                <h3>Agentic AI Recruitment Assistant</h3>
-
-                <p class="project-description">
+</div>
+</article>
+</div>
+<!-- Project 4 -->
+<div class="col-lg-6">
+<article class="project-card">
+<img alt="People collaborating around a laptop representing an AI recruitment assistant" class="project-image" loading="lazy" src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&amp;fit=crop&amp;w=1200&amp;q=85"/>
+<div class="project-content">
+<span class="project-type" data-i18n="projects.type4">BERT · NLP · Agentic AI</span>
+<h3 data-i18n="projects.title4">Agentic AI Recruitment Assistant</h3>
+<p class="project-description" data-i18n="projects.description4">
                   An AI-assisted recruitment workflow designed to support candidate
                   screening, profile matching, ranking, and interview analysis.
                 </p>
-
-                <ul class="project-points">
-                  <li>Used a BERT-based approach for candidate-related text analysis, achieving a reported model accuracy of 92%.</li>
-                  <li>Combined semantic embeddings, candidate ranking, and interview transcription in an AI-assisted recruitment workflow.</li>
-                </ul>
-
-                <a class="project-link"
-                   href="https://github.com/Siwartaktak/HR-Agent"
-                   target="_blank" rel="noopener">
+<ul class="project-points">
+<li data-i18n="projects.point7">Used a BERT-based approach for candidate-related text analysis, achieving a reported model accuracy of 92%.</li>
+<li data-i18n="projects.point8">Combined semantic embeddings, candidate ranking, and interview transcription in an AI-assisted recruitment workflow.</li>
+</ul>
+<a class="project-link" data-i18n="projects.source" href="https://github.com/Siwartaktak/HR-Agent" rel="noopener" target="_blank">
                   View source code <i class="bi bi-github"></i>
-                </a>
-              </div>
-            </article>
-          </div>
-
-          <!-- Project 5 -->
-          <div class="col-lg-6">
-            <article class="project-card">
-
-              <img
-                src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=85"
-                class="project-image"
-                alt="Data analytics dashboard representing a customer churn prediction pipeline"
-                loading="lazy">
-
-              <div class="project-content">
-                <span class="project-type">MLOps · Docker · Monitoring</span>
-                <h3>End-to-End Customer Churn MLOps Pipeline</h3>
-
-                <p class="project-description">
+</a>
+</div>
+</article>
+</div>
+<!-- Project 5 -->
+<div class="col-lg-6">
+<article class="project-card">
+<img alt="Data analytics dashboard representing a customer churn prediction pipeline" class="project-image" loading="lazy" src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&amp;fit=crop&amp;w=1200&amp;q=85"/>
+<div class="project-content">
+<span class="project-type" data-i18n="projects.type5">MLOps · Docker · Monitoring</span>
+<h3 data-i18n="projects.title5">End-to-End Customer Churn MLOps Pipeline</h3>
+<p class="project-description" data-i18n="projects.description5">
                   An end-to-end machine learning pipeline designed to streamline
                   customer churn prediction, model tracking, API deployment,
                   and monitoring.
                 </p>
-
-                <ul class="project-points">
-                  <li>Integrated MLflow, Docker, and FastAPI to manage model experimentation and deployment.</li>
-                  <li>Added Prometheus and Grafana monitoring, reducing the model deployment cycle from two days to two hours.</li>
-                </ul>
-
-                <a class="project-link"
-                   href="https://github.com/Siwartaktak/Customer-Churn-Prediction"
-                   target="_blank" rel="noopener">
+<ul class="project-points">
+<li data-i18n="projects.point9">Integrated MLflow, Docker, and FastAPI to manage model experimentation and deployment.</li>
+<li data-i18n="projects.point10">Added Prometheus and Grafana monitoring, reducing the model deployment cycle from two days to two hours.</li>
+</ul>
+<a class="project-link" data-i18n="projects.source" href="https://github.com/Siwartaktak/Customer-Churn-Prediction" rel="noopener" target="_blank">
                   View source code <i class="bi bi-github"></i>
-                </a>
-              </div>
-            </article>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= EXPERIENCE ================= -->
-    <section id="experience" class="section">
-      <div class="container">
-
-        <div class="section-heading">
-          <span class="section-eyebrow">Where I've contributed</span>
-          <h2>Professional Experience</h2>
-        </div>
-
-        <div class="timeline">
-
-          <div class="timeline-item">
-            <div class="timeline-date">February 2026 – August 2026</div>
-            <h3>Data Science & Generative AI Intern</h3>
-            <span class="timeline-company">FOREO · Germany</span>
-            <ul>
-              <li>Worked on an AI-powered skincare trend intelligence solution using more than 110,000 social media posts from Instagram, TikTok, and YouTube.</li>
-              <li>Developed machine learning and NLP workflows for topic discovery and content prediction, alongside a RAG assistant and specialised AI-agent workflows.</li>
-              <li>Worked with Python, BERTopic, FastAPI, Angular, PostgreSQL, LangChain, Ollama, and related AI development tools.</li>
-              <li>Evaluated AI-generated outputs for relevance, accuracy, consistency, and quality, refining prompts and workflows based on the results.</li>
-            </ul>
-          </div>
-
-          <div class="timeline-item">
-            <div class="timeline-date">June 2025 – August 2025</div>
-            <h3>Machine Learning Project</h3>
-            <span class="timeline-company">ESPRIT · Tunisia</span>
-            <ul>
-              <li>Applied K-Means and hierarchical clustering to support balanced student team formation using multiple student attributes.</li>
-              <li>Contributed to a process that improved team balance by 35% and reduced processing time by 60%.</li>
-            </ul>
-          </div>
-
-          <div class="timeline-item">
-            <div class="timeline-date">July 2024 – September 2024</div>
-            <h3>Data Analyst Intern</h3>
-            <span class="timeline-company">Prologic · Tunisia</span>
-            <ul>
-              <li>Worked with data from eight applications and developed Power BI dashboards covering more than 15 KPIs across four departments.</li>
-              <li>Helped reduce reporting time by 70% through improved reporting and dashboard workflows.</li>
-            </ul>
-          </div>
-
-          <div class="timeline-item">
-            <div class="timeline-date">Summer 2022</div>
-            <h3>IT Intern</h3>
-            <span class="timeline-company">Bank of Tunisia · Tunisia</span>
-            <ul>
-              <li>Assisted with IT deployment and system preparation tasks in a professional banking environment.</li>
-              <li>Gained practical exposure to MDT/SCCM, PXE boot processes, and backup server operations.</li>
-            </ul>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= EDUCATION ================= -->
-    <section id="education" class="section section-alt">
-      <div class="container">
-
-        <div class="section-heading">
-          <span class="section-eyebrow">Academic background</span>
-          <h2>Education</h2>
-        </div>
-
-        <div class="timeline">
-
-          <div class="timeline-item">
-            <div class="timeline-date">September 2021 – November 2026</div>
-            <h3>Engineering Degree in Computer Science</h3>
-            <span class="timeline-company">
+</a>
+</div>
+</article>
+</div>
+</div>
+</div>
+</section>
+<!-- ================= EXPERIENCE ================= -->
+<section class="section" id="experience">
+<div class="container">
+<div class="section-heading">
+<span class="section-eyebrow" data-i18n="experience.eyebrow">Where I've contributed</span>
+<h2 data-i18n="experience.title">Professional Experience</h2>
+</div>
+<div class="timeline">
+<div class="timeline-item">
+<div class="timeline-date">February 2026 – August 2026</div>
+<h3 data-i18n="experience.role1">Data Science &amp; Generative AI Intern</h3>
+<span class="timeline-company">FOREO · Germany</span>
+<ul>
+<li data-i18n="experience.point1">Worked on an AI-powered skincare trend intelligence solution using more than 110,000 social media posts from Instagram, TikTok, and YouTube.</li>
+<li data-i18n="experience.point2">Developed machine learning and NLP workflows for topic discovery and content prediction, alongside a RAG assistant and specialised AI-agent workflows.</li>
+<li data-i18n="experience.point3">Worked with Python, BERTopic, FastAPI, Angular, PostgreSQL, LangChain, Ollama, and related AI development tools.</li>
+<li data-i18n="experience.point4">Evaluated AI-generated outputs for relevance, accuracy, consistency, and quality, refining prompts and workflows based on the results.</li>
+</ul>
+</div>
+<div class="timeline-item">
+<div class="timeline-date">June 2025 – August 2025</div>
+<h3 data-i18n="experience.role2">Machine Learning Project</h3>
+<span class="timeline-company">ESPRIT · Tunisia</span>
+<ul>
+<li data-i18n="experience.point5">Applied K-Means and hierarchical clustering to support balanced student team formation using multiple student attributes.</li>
+<li data-i18n="experience.point6">Contributed to a process that improved team balance by 35% and reduced processing time by 60%.</li>
+</ul>
+</div>
+<div class="timeline-item">
+<div class="timeline-date">July 2024 – September 2024</div>
+<h3 data-i18n="experience.role3">Data Analyst Intern</h3>
+<span class="timeline-company">Prologic · Tunisia</span>
+<ul>
+<li data-i18n="experience.point7">Worked with data from eight applications and developed Power BI dashboards covering more than 15 KPIs across four departments.</li>
+<li data-i18n="experience.point8">Helped reduce reporting time by 70% through improved reporting and dashboard workflows.</li>
+</ul>
+</div>
+<div class="timeline-item">
+<div class="timeline-date">Summer 2022</div>
+<h3 data-i18n="experience.role4">IT Intern</h3>
+<span class="timeline-company">Bank of Tunisia · Tunisia</span>
+<ul>
+<li data-i18n="experience.point9">Assisted with IT deployment and system preparation tasks in a professional banking environment.</li>
+<li data-i18n="experience.point10">Gained practical exposure to MDT/SCCM, PXE boot processes, and backup server operations.</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<!-- ================= EDUCATION ================= -->
+<section class="section section-alt" id="education">
+<div class="container">
+<div class="section-heading">
+<span class="section-eyebrow" data-i18n="education.eyebrow">Academic background</span>
+<h2 data-i18n="education.title">Education</h2>
+</div>
+<div class="timeline">
+<div class="timeline-item">
+<div class="timeline-date">September 2021 – November 2026</div>
+<h3 data-i18n="education.degree">Engineering Degree in Computer Science</h3>
+<span class="timeline-company">
               ESPRIT – Private Higher School of Engineering and Technology · Tunisia
             </span>
-            <p>Specialization in Data Science & Artificial Intelligence.</p>
-            <ul>
-              <li>Academic ranking: Top 5% of the class.</li>
-              <li>Final-year project: 18.85/20 (Excellent).</li>
-            </ul>
-          </div>
-
-          <div class="timeline-item">
-            <div class="timeline-date">October 2025 – September 2026</div>
-            <h3>Exchange Studies in Computer Science</h3>
-            <span class="timeline-company">
+<p data-i18n="education.specialization">Specialization in Data Science &amp; Artificial Intelligence.</p>
+<ul>
+<li data-i18n="education.rank">Academic ranking: Top 5% of the class.</li>
+<li data-i18n="education.project">Final-year project: 18.85/20 (Excellent).</li>
+</ul>
+</div>
+<div class="timeline-item">
+<div class="timeline-date">October 2025 – September 2026</div>
+<h3 data-i18n="education.exchange">Exchange Studies in Computer Science</h3>
+<span class="timeline-company">
               Philipps-Universität Marburg · Germany
             </span>
-            <p>
+<p data-i18n="education.exchangeText">
               Exchange study experience in Computer Science, complementing
               engineering studies with an international academic environment.
             </p>
-          </div>
-
-          <div class="timeline-item">
-            <div class="timeline-date">2020 – 2021</div>
-            <h3>Baccalaureate in Mathematics</h3>
-            <span class="timeline-company">Laouina High School · Tunisia</span>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= CERTIFICATIONS ================= -->
-    <section id="certifications" class="section">
-      <div class="container">
-
-        <div class="section-heading">
-          <span class="section-eyebrow">Continuous learning</span>
-          <h2>Certifications & Training</h2>
-          <p>
+</div>
+<div class="timeline-item">
+<div class="timeline-date">2020 – 2021</div>
+<h3 data-i18n="education.baccalaureate">Baccalaureate in Mathematics</h3>
+<span class="timeline-company">Laouina High School · Tunisia</span>
+</div>
+</div>
+</div>
+</section>
+<!-- ================= CERTIFICATIONS ================= -->
+<section class="section" id="certifications">
+<div class="container">
+<div class="section-heading">
+<span class="section-eyebrow" data-i18n="certs.eyebrow">Continuous learning</span>
+<h2 data-i18n="certs.title">Certifications &amp; Training</h2>
+<p data-i18n="certs.intro">
             Selected certifications and courses in artificial intelligence,
             deep learning, cloud foundations, software technologies, and professional development.
           </p>
-        </div>
-
-        <div class="row g-4">
-
-          <!-- 1 -->
-          <div class="col-md-6 col-lg-4">
-            <div class="cert-card">
-              <i class="bi bi-patch-check cert-icon"></i>
-              <h3>AI Agents Architecture</h3>
-              <p>365 Data Science · November 2026</p>
-              <a class="btn-outline-main"
-                 href="assets/img/certificates/ai-agents-architecture-ceritf.pdf"
-                 target="_blank" rel="noopener">
-                <i class="bi bi-file-earmark-pdf"></i> View Certificate
+</div>
+<div class="row g-4">
+<!-- 1 -->
+<div class="col-md-6 col-lg-4">
+<div class="cert-card">
+<i class="bi bi-patch-check cert-icon"></i>
+<h3>AI Agents Architecture</h3>
+<p>365 Data Science · November 2026</p>
+<a class="btn-outline-main" data-i18n="certs.view" href="assets/img/certificates/ai-agents-architecture-ceritf.pdf" rel="noopener" target="_blank">
+<i class="bi bi-file-earmark-pdf"></i> View Certificate
               </a>
-            </div>
-          </div>
-
-          <!-- 2 -->
-          <div class="col-md-6 col-lg-4">
-            <div class="cert-card">
-              <i class="bi bi-patch-check cert-icon"></i>
-              <h3>AI Agents in Practice</h3>
-              <p>365 Data Science · November 2026</p>
-              <a class="btn-outline-main"
-                 href="assets/img/certificates/ai-agents-in-practice-certif.pdf"
-                 target="_blank" rel="noopener">
-                <i class="bi bi-file-earmark-pdf"></i> View Certificate
+</div>
+</div>
+<!-- 2 -->
+<div class="col-md-6 col-lg-4">
+<div class="cert-card">
+<i class="bi bi-patch-check cert-icon"></i>
+<h3>AI Agents in Practice</h3>
+<p>365 Data Science · November 2026</p>
+<a class="btn-outline-main" data-i18n="certs.view" href="assets/img/certificates/ai-agents-in-practice-certif.pdf" rel="noopener" target="_blank">
+<i class="bi bi-file-earmark-pdf"></i> View Certificate
               </a>
-            </div>
-          </div>
-
-          <!-- 3 -->
-          <div class="col-md-6 col-lg-4">
-            <div class="cert-card">
-              <i class="bi bi-patch-check cert-icon"></i>
-              <h3>AI in Advertising</h3>
-              <p>Course certificate</p>
-              <a class="btn-outline-main"
-                 href="assets/img/certificates/AI%20ads.pdf"
-                 target="_blank" rel="noopener">
-                <i class="bi bi-file-earmark-pdf"></i> View Certificate
+</div>
+</div>
+<!-- 3 -->
+<div class="col-md-6 col-lg-4">
+<div class="cert-card">
+<i class="bi bi-patch-check cert-icon"></i>
+<h3>AI in Advertising</h3>
+<p>Course certificate</p>
+<a class="btn-outline-main" data-i18n="certs.view" href="assets/img/certificates/AI%20ads.pdf" rel="noopener" target="_blank">
+<i class="bi bi-file-earmark-pdf"></i> View Certificate
               </a>
-            </div>
-          </div>
-
-          <!-- 4 -->
-          <div class="col-md-6 col-lg-4">
-            <div class="cert-card">
-              <i class="bi bi-patch-check cert-icon"></i>
-              <h3>Building Transformer-Based NLP Applications</h3>
-              <p>Hugging Face · October 2025</p>
-              <a class="btn-outline-main"
-                 href="assets/img/certificates/NLP%20Certif.pdf"
-                 target="_blank" rel="noopener">
-                <i class="bi bi-file-earmark-pdf"></i> View Certificate
+</div>
+</div>
+<!-- 4 -->
+<div class="col-md-6 col-lg-4">
+<div class="cert-card">
+<i class="bi bi-patch-check cert-icon"></i>
+<h3>Building Transformer-Based NLP Applications</h3>
+<p>Hugging Face · October 2025</p>
+<a class="btn-outline-main" data-i18n="certs.view" href="assets/img/certificates/NLP%20Certif.pdf" rel="noopener" target="_blank">
+<i class="bi bi-file-earmark-pdf"></i> View Certificate
               </a>
-            </div>
-          </div>
-
-          <!-- 5 -->
-          <div class="col-md-6 col-lg-4">
-            <div class="cert-card">
-              <i class="bi bi-patch-check cert-icon"></i>
-              <h3>Fundamentals of Deep Learning</h3>
-              <p>NVIDIA · October 2025</p>
-              <a class="btn-outline-main"
-                 href="assets/img/certificates/Deep%20learning%20certificate.pdf"
-                 target="_blank" rel="noopener">
-                <i class="bi bi-file-earmark-pdf"></i> View Certificate
+</div>
+</div>
+<!-- 5 -->
+<div class="col-md-6 col-lg-4">
+<div class="cert-card">
+<i class="bi bi-patch-check cert-icon"></i>
+<h3>Fundamentals of Deep Learning</h3>
+<p>NVIDIA · October 2025</p>
+<a class="btn-outline-main" data-i18n="certs.view" href="assets/img/certificates/Deep%20learning%20certificate.pdf" rel="noopener" target="_blank">
+<i class="bi bi-file-earmark-pdf"></i> View Certificate
               </a>
-            </div>
-          </div>
-
-          <!-- 6 -->
-          <div class="col-md-6 col-lg-4">
-            <div class="cert-card">
-              <i class="bi bi-patch-check cert-icon"></i>
-              <h3>AWS Academy Cloud Foundations</h3>
-              <p>AWS Academy · October 2025</p>
-              <a class="btn-outline-main"
-                 href="assets/img/certificates/AWS_Academy_Graduate___Cloud_Foundations___Training_Badge_Badge20251021-31-mo9mec.pdf"
-                 target="_blank" rel="noopener">
-                <i class="bi bi-file-earmark-pdf"></i> View Certificate
+</div>
+</div>
+<!-- 6 -->
+<div class="col-md-6 col-lg-4">
+<div class="cert-card">
+<i class="bi bi-patch-check cert-icon"></i>
+<h3>AWS Academy Cloud Foundations</h3>
+<p>AWS Academy · October 2025</p>
+<a class="btn-outline-main" data-i18n="certs.view" href="assets/img/certificates/AWS_Academy_Graduate___Cloud_Foundations___Training_Badge_Badge20251021-31-mo9mec.pdf" rel="noopener" target="_blank">
+<i class="bi bi-file-earmark-pdf"></i> View Certificate
               </a>
-            </div>
-          </div>
-
-          <!-- 7 -->
-          <div class="col-md-6 col-lg-4">
-            <div class="cert-card">
-              <i class="bi bi-patch-check cert-icon"></i>
-              <h3>RAG with LangChain</h3>
-              <p>DataScientist.fr · February 2025</p>
-              <a class="btn-outline-main"
-                 href="assets/img/certificates/Introduction_au_RAG_avec_LangChain_Taktak_Siwar_certificat.pdf"
-                 target="_blank" rel="noopener">
-                <i class="bi bi-file-earmark-pdf"></i> View Certificate
+</div>
+</div>
+<!-- 7 -->
+<div class="col-md-6 col-lg-4">
+<div class="cert-card">
+<i class="bi bi-patch-check cert-icon"></i>
+<h3>RAG with LangChain</h3>
+<p>DataScientist.fr · February 2025</p>
+<a class="btn-outline-main" data-i18n="certs.view" href="assets/img/certificates/Introduction_au_RAG_avec_LangChain_Taktak_Siwar_certificat.pdf" rel="noopener" target="_blank">
+<i class="bi bi-file-earmark-pdf"></i> View Certificate
               </a>
-            </div>
-          </div>
-
-          <!-- 8 -->
-          <div class="col-md-6 col-lg-4">
-            <div class="cert-card">
-              <i class="bi bi-patch-check cert-icon"></i>
-              <h3>Introduction to Docker</h3>
-              <p>DataScientist.fr · February 2025</p>
-              <a class="btn-outline-main"
-                 href="assets/img/certificates/Introduction_%C3%A0_Docker_Taktak_Siwar_certificat.pdf"
-                 target="_blank" rel="noopener">
-                <i class="bi bi-file-earmark-pdf"></i> View Certificate
+</div>
+</div>
+<!-- 8 -->
+<div class="col-md-6 col-lg-4">
+<div class="cert-card">
+<i class="bi bi-patch-check cert-icon"></i>
+<h3>Introduction to Docker</h3>
+<p>DataScientist.fr · February 2025</p>
+<a class="btn-outline-main" data-i18n="certs.view" href="assets/img/certificates/Introduction_%C3%A0_Docker_Taktak_Siwar_certificat.pdf" rel="noopener" target="_blank">
+<i class="bi bi-file-earmark-pdf"></i> View Certificate
               </a>
-            </div>
-          </div>
-
-          <!-- 9 -->
-          <div class="col-md-6 col-lg-4">
-            <div class="cert-card">
-              <i class="bi bi-patch-check cert-icon"></i>
-              <h3>Kubernetes Fundamentals</h3>
-              <p>DataScientist.fr · February 2025</p>
-              <a class="btn-outline-main"
-                 href="assets/img/certificates/Fondamentaux_Kubernetes_Taktak_Siwar_certificat.pdf"
-                 target="_blank" rel="noopener">
-                <i class="bi bi-file-earmark-pdf"></i> View Certificate
+</div>
+</div>
+<!-- 9 -->
+<div class="col-md-6 col-lg-4">
+<div class="cert-card">
+<i class="bi bi-patch-check cert-icon"></i>
+<h3>Kubernetes Fundamentals</h3>
+<p>DataScientist.fr · February 2025</p>
+<a class="btn-outline-main" data-i18n="certs.view" href="assets/img/certificates/Fondamentaux_Kubernetes_Taktak_Siwar_certificat.pdf" rel="noopener" target="_blank">
+<i class="bi bi-file-earmark-pdf"></i> View Certificate
               </a>
-            </div>
-          </div>
-
-          <!-- 10 -->
-          <div class="col-md-6 col-lg-4">
-            <div class="cert-card">
-              <i class="bi bi-patch-check cert-icon"></i>
-              <h3>Introduction to Cybersecurity</h3>
-              <p>Course certificate</p>
-              <a class="btn-outline-main"
-                 href="assets/img/certificates/Intro%20to%20cybersecurity%20course%20certif.pdf"
-                 target="_blank" rel="noopener">
-                <i class="bi bi-file-earmark-pdf"></i> View Certificate
+</div>
+</div>
+<!-- 10 -->
+<div class="col-md-6 col-lg-4">
+<div class="cert-card">
+<i class="bi bi-patch-check cert-icon"></i>
+<h3>Introduction to Cybersecurity</h3>
+<p>Course certificate</p>
+<a class="btn-outline-main" data-i18n="certs.view" href="assets/img/certificates/Intro%20to%20cybersecurity%20course%20certif.pdf" rel="noopener" target="_blank">
+<i class="bi bi-file-earmark-pdf"></i> View Certificate
               </a>
-            </div>
-          </div>
-
-          <!-- 11 -->
-          <div class="col-md-6 col-lg-4">
-            <div class="cert-card">
-              <i class="bi bi-patch-check cert-icon"></i>
-              <h3>Emotional and Social Intelligence</h3>
-              <p>Coursera · December 2023</p>
-              <a class="btn-outline-main"
-                 href="assets/img/certificates/Emotional%26SocialIntelligence.pdf"
-                 target="_blank" rel="noopener">
-                <i class="bi bi-file-earmark-pdf"></i> View Certificate
+</div>
+</div>
+<!-- 11 -->
+<div class="col-md-6 col-lg-4">
+<div class="cert-card">
+<i class="bi bi-patch-check cert-icon"></i>
+<h3>Emotional and Social Intelligence</h3>
+<p>Coursera · December 2023</p>
+<a class="btn-outline-main" data-i18n="certs.view" href="assets/img/certificates/Emotional%26SocialIntelligence.pdf" rel="noopener" target="_blank">
+<i class="bi bi-file-earmark-pdf"></i> View Certificate
               </a>
-            </div>
-          </div>
-
-          <!-- 12 -->
-          <div class="col-md-6 col-lg-4">
-            <div class="cert-card">
-              <i class="bi bi-patch-check cert-icon"></i>
-              <h3>Introduction to Psychology</h3>
-              <p>Course certificate</p>
-              <a class="btn-outline-main"
-                 href="assets/img/certificates/Intro%20to%20psychology.pdf"
-                 target="_blank" rel="noopener">
-                <i class="bi bi-file-earmark-pdf"></i> View Certificate
+</div>
+</div>
+<!-- 12 -->
+<div class="col-md-6 col-lg-4">
+<div class="cert-card">
+<i class="bi bi-patch-check cert-icon"></i>
+<h3>Introduction to Psychology</h3>
+<p>Course certificate</p>
+<a class="btn-outline-main" data-i18n="certs.view" href="assets/img/certificates/Intro%20to%20psychology.pdf" rel="noopener" target="_blank">
+<i class="bi bi-file-earmark-pdf"></i> View Certificate
               </a>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-<!-- ================= LANGUAGES ================= -->
-<section id="languages" class="section section-alt">
-  <div class="container">
-
-    <div class="section-heading">
-      <span class="section-eyebrow">Communication</span>
-      <h2>Languages</h2>
-    </div>
-
-    <div class="row row-cols-2 row-cols-md-5 g-3">
-
-      <div class="col">
-        <div class="language-card">
-          <strong>Arabic</strong>
-          <span>Native</span>
-        </div>
-      </div>
-
-      <div class="col">
-        <div class="language-card">
-          <strong>French</strong>
-          <span>C2 · Proficient</span>
-        </div>
-      </div>
-
-      <div class="col">
-        <div class="language-card">
-          <strong>English</strong>
-          <span>C1 · IELTS 7.0</span>
-        </div>
-      </div>
-
-      <div class="col">
-        <div class="language-card">
-          <strong>Turkish</strong>
-          <span>B2 · Upper Intermediate</span>
-        </div>
-      </div>
-
-      <div class="col">
-        <div class="language-card">
-          <strong>German</strong>
-          <span>A2 · Currently learning</span>
-        </div>
-      </div>
-
-    </div>
-  </div>
+</div>
+</div>
+</div>
+</div>
 </section>
-    <!-- ================= RESUME ================= -->
-    <section id="resume" class="section">
-      <div class="container">
-
-        <div class="resume-panel">
-          <div class="row align-items-center g-4">
-
-            <div class="col-lg-8">
-              <h2>Want to know more about my experience?</h2>
-              <p>
+<!-- ================= LANGUAGES ================= -->
+<section class="section section-alt" id="languages">
+<div class="container">
+<div class="section-heading">
+<span class="section-eyebrow" data-i18n="languages.eyebrow">Communication</span>
+<h2 data-i18n="languages.title">Languages</h2>
+</div>
+<div class="row row-cols-2 row-cols-md-5 g-3">
+<div class="col">
+<div class="language-card">
+<strong>Arabic</strong>
+<span data-i18n="languages.arabic">Native</span>
+</div>
+</div>
+<div class="col">
+<div class="language-card">
+<strong>French</strong>
+<span data-i18n="languages.french">C2 · Proficient</span>
+</div>
+</div>
+<div class="col">
+<div class="language-card">
+<strong>English</strong>
+<span data-i18n="languages.english">C1 · IELTS 7.0</span>
+</div>
+</div>
+<div class="col">
+<div class="language-card">
+<strong>Turkish</strong>
+<span data-i18n="languages.turkish">B2 · Upper Intermediate</span>
+</div>
+</div>
+<div class="col">
+<div class="language-card">
+<strong>German</strong>
+<span data-i18n="languages.german">A2 · Currently learning</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ================= RESUME ================= -->
+<section class="section" id="resume">
+<div class="container">
+<div class="resume-panel">
+<div class="row align-items-center g-4">
+<div class="col-lg-8">
+<h2 data-i18n="resume.title">Want to know more about my experience?</h2>
+<p data-i18n="resume.text">
                 Explore my CV for a closer look at my education, professional
                 experience, technical skills, and selected projects.
               </p>
-            </div>
-
-            <div class="col-lg-4 text-lg-end">
-              <a href="assets/img/Resume/Siwar_Taktak.pdf"
-                 class="btn-main" target="_blank" rel="noopener">
+</div>
+<div class="col-lg-4 text-lg-end">
+<a class="btn-main" data-i18n="resume.button" href="assets/img/Resume/Siwar_Taktak.pdf" rel="noopener" target="_blank">
                 View my CV <i class="bi bi-file-earmark-pdf"></i>
-              </a>
-            </div>
-
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= CONTACT ================= -->
-    <section id="contact" class="section section-alt">
-      <div class="container">
-
-        <div class="section-heading">
-          <span class="section-eyebrow">Get in touch</span>
-          <h2>Contact</h2>
-          <p>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ================= CONTACT ================= -->
+<section class="section section-alt" id="contact">
+<div class="container">
+<div class="section-heading">
+<span class="section-eyebrow" data-i18n="contact.eyebrow">Get in touch</span>
+<h2 data-i18n="contact.title">Contact</h2>
+<p data-i18n="contact.intro">
             Interested in working together or discussing an opportunity?
             Feel free to reach out.
           </p>
-        </div>
-
-        <div class="row g-4">
-
-          <div class="col-lg-5">
-            <div class="row g-3">
-
-              <div class="col-12">
-                <div class="contact-info-card">
-                  <i class="bi bi-envelope"></i>
-                  <h3>Email</h3>
-                  <p>
-                    <a href="mailto:siwar.taktakk@gmail.com">
+</div>
+<div class="row g-4">
+<div class="col-lg-5">
+<div class="row g-3">
+<div class="col-12">
+<div class="contact-info-card">
+<i class="bi bi-envelope"></i>
+<h3 data-i18n="contact.email">Email</h3>
+<p>
+<a data-i18n="contact.emailAddress" href="mailto:siwar.taktakk@gmail.com">
                       siwar.taktakk@gmail.com
                     </a>
-                  </p>
-                </div>
-              </div>
-
-              <div class="col-12">
-                <div class="contact-info-card">
-                  <i class="bi bi-geo-alt"></i>
-                  <h3>Location</h3>
-                  <p>Germany</p>
-                </div>
-              </div>
-
-              <div class="col-12">
-                <div class="contact-info-card">
-                  <i class="bi bi-file-earmark-person"></i>
-                  <h3>Resume</h3>
-                  <p>
-                    <a href="assets/img/Resume/Siwar_Taktak.pdf" target="_blank" rel="noopener">
+</p>
+</div>
+</div>
+<div class="col-12">
+<div class="contact-info-card">
+<i class="bi bi-geo-alt"></i>
+<h3 data-i18n="contact.location">Location</h3>
+<p>Germany</p>
+</div>
+</div>
+<div class="col-12">
+<div class="contact-info-card">
+<i class="bi bi-file-earmark-person"></i>
+<h3 data-i18n="contact.resume">Resume</h3>
+<p>
+<a data-i18n="contact.cvLink" href="assets/img/Resume/Siwar_Taktak.pdf" rel="noopener" target="_blank">
                       View or download my CV
                     </a>
-                  </p>
-                </div>
-              </div>
-
-            </div>
-
-            <div class="social-links">
-              <a href="https://www.linkedin.com/in/siwar-taktak-872b30220/"
-                 target="_blank" rel="noopener" aria-label="LinkedIn">
-                <i class="bi bi-linkedin"></i>
-              </a>
-
-              <a href="https://github.com/Siwartaktak"
-                 target="_blank" rel="noopener" aria-label="GitHub">
-                <i class="bi bi-github"></i>
-              </a>
-
-              <a href="mailto:siwar.taktakk@gmail.com" aria-label="Email">
-                <i class="bi bi-envelope"></i>
-              </a>
-            </div>
-          </div>
-
-          <div class="col-lg-7">
-            <form class="contact-form" id="contact-form">
-
-              <div class="row g-3">
-
-                <div class="col-md-6">
-                  <label for="name" class="form-label">Your name</label>
-                  <input type="text" name="name" id="name"
-                    class="form-control" placeholder="Your name" required>
-                </div>
-
-                <div class="col-md-6">
-                  <label for="email" class="form-label">Your email</label>
-                  <input type="email" name="email" id="email"
-                    class="form-control" placeholder="name@example.com" required>
-                </div>
-
-                <div class="col-12">
-                  <label for="subject" class="form-label">Subject</label>
-                  <input type="text" name="subject" id="subject"
-                    class="form-control" placeholder="Subject" required>
-                </div>
-
-                <div class="col-12">
-                  <label for="message" class="form-label">Message</label>
-                  <textarea name="message" id="message" rows="6"
-                    class="form-control" placeholder="Write your message..." required></textarea>
-                </div>
-
-                <div class="col-12">
-                  <button type="submit" class="btn-main" id="submit-button">
+</p>
+</div>
+</div>
+</div>
+<div class="social-links">
+<a aria-label="LinkedIn" href="https://www.linkedin.com/in/siwar-taktak-872b30220/" rel="noopener" target="_blank">
+<i class="bi bi-linkedin"></i>
+</a>
+<a aria-label="GitHub" href="https://github.com/Siwartaktak" rel="noopener" target="_blank">
+<i class="bi bi-github"></i>
+</a>
+<a aria-label="Email" href="mailto:siwar.taktakk@gmail.com">
+<i class="bi bi-envelope"></i>
+</a>
+</div>
+</div>
+<div class="col-lg-7">
+<form class="contact-form" id="contact-form">
+<div class="row g-3">
+<div class="col-md-6">
+<label class="form-label" data-i18n="form.name" for="name">Your name</label>
+<input class="form-control" data-i18n-placeholder="form.namePlaceholder" id="name" name="name" placeholder="Your name" required="" type="text"/>
+</div>
+<div class="col-md-6">
+<label class="form-label" data-i18n="form.email" for="email">Your email</label>
+<input class="form-control" data-i18n-placeholder="form.emailPlaceholder" id="email" name="email" placeholder="name@example.com" required="" type="email"/>
+</div>
+<div class="col-12">
+<label class="form-label" data-i18n="form.subject" for="subject">Subject</label>
+<input class="form-control" data-i18n-placeholder="form.subjectPlaceholder" id="subject" name="subject" placeholder="Subject" required="" type="text"/>
+</div>
+<div class="col-12">
+<label class="form-label" data-i18n="form.message" for="message">Message</label>
+<textarea class="form-control" data-i18n-placeholder="form.messagePlaceholder" id="message" name="message" placeholder="Write your message..." required="" rows="6"></textarea>
+</div>
+<div class="col-12">
+<button class="btn-main" data-i18n="form.send" id="submit-button" type="submit">
                     Send message <i class="bi bi-send"></i>
-                  </button>
-                  <p id="form-status" class="mt-3 mb-0" role="status"></p>
-                </div>
-
-              </div>
-            </form>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-  </main>
-
-  <!-- ================= FOOTER ================= -->
-  <footer class="site-footer">
-    <div class="container">
-      <p class="mb-1">
+</button>
+<p class="mt-3 mb-0" id="form-status" role="status"></p>
+</div>
+</div>
+</form>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- ================= FOOTER ================= -->
+<footer class="site-footer">
+<div class="container">
+<p class="mb-1" data-i18n="footer.rights">
         © <span id="current-year"></span> Siwar Taktak. All rights reserved.
       </p>
-      <p class="mb-0">Designed with care.</p>
-    </div>
-  </footer>
+<p class="mb-0" data-i18n="footer.design">Designed with care.</p>
+</div>
+</footer>
+<a aria-label="Back to top" class="back-to-top" data-i18n-aria="nav.backToTop" href="#home" id="back-to-top">
+<i class="bi bi-arrow-up"></i>
+</a>
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+const translations = {"en":{"nav.brand":"Why work with me<span>?</span>","nav.home":"Home","nav.about":"About Me","nav.skills":"Skills","nav.projects":"Projects","nav.experience":"Experience","nav.education":"Education","nav.certifications":"Certifications","nav.contact":"Contact","nav.toggle":"Toggle navigation","nav.backToTop":"Back to top","hero.kicker":"Computer Science Engineer","hero.description":"I work at the intersection of software engineering, data science, and artificial intelligence — turning technical ideas into practical solutions.","hero.explore":"Explore my work <i class=\"bi bi-arrow-down-right\"></i>","hero.cv":"View CV <i class=\"bi bi-file-earmark-pdf\"></i>","hero.location":"<i class=\"bi bi-geo-alt\"></i> Based in <strong>Germany</strong> · Open to junior opportunities across Germany and Europe.","about.eyebrow":"A little about me","about.title":"About Me","about.intro":"A computer science engineer interested in building technology that is useful, thoughtful, and grounded in real-world needs.","about.paragraph1":"I'm a communicative, empathetic and open person with strong social and emotional intelligence. I enjoy meeting new people, understanding different perspectives and working together with others.","about.paragraph2":"I adapt quickly to new environments, take initiative when needed and genuinely enjoy learning new things. In everything I do, I bring a positive attitude, curiosity and flexibility.","about.fact.degree":"Engineering Degree","about.fact.rank":"Top 5%","about.fact.international":"International","about.fact.multilingual":"Multilingual","about.fact.degreeSub":"Computer Science","about.fact.rankSub":"Class ranking","about.fact.internationalSub":"Study experience in Germany","about.fact.multilingualSub":"Arabic, French, English, Turkish, German","skills.eyebrow":"My technical toolkit","skills.title":"Skills & Technologies","skills.intro":"Technologies and tools I have worked with across software development, data science, machine learning, and AI projects.","skills.category1":"Programming Languages","skills.category2":"AI & Machine Learning","skills.category3":"Generative AI & Agentic Systems","skills.category4":"Frontend Development","skills.category5":"Backend & Databases","skills.category6":"DevOps, MLOps & Tools","skills.category7":"Data & Analytics","skills.category8":"Professional Skills","skills.soft1":"Communication","skills.soft2":"Collaboration","skills.soft3":"Adaptability","skills.soft4":"Critical Thinking","skills.soft5":"Problem-Solving","skills.soft6":"Analytical Thinking","skills.soft7":"Fast Learning","skills.soft8":"Empathy","projects.eyebrow":"Selected work","projects.title":"Projects","projects.intro":"A selection of projects where I applied software engineering, data science, and AI to practical problems.","projects.type1":"Professional project · Data Science & GenAI","projects.type2":"NLP · Streamlit · Career Technology","projects.type3":"Professional project · Machine Learning","projects.type4":"BERT · NLP · Agentic AI","projects.type5":"MLOps · Docker · Monitoring","projects.title1":"AI-Powered Skincare Trend Intelligence","projects.title2":"CV Tailor & Smart Rejection Analyzer","projects.title3":"Machine Learning for Balanced Student Teams","projects.title4":"Agentic AI Recruitment Assistant","projects.title5":"End-to-End Customer Churn MLOps Pipeline","projects.description1":"An AI-powered solution designed to identify emerging skincare trends from social media data and transform insights into structured, actionable content strategies.","projects.description2":"Two NLP-powered tools that help job seekers tailor their CVs to job descriptions and understand potential reasons behind application rejections.","projects.description3":"A machine learning project focused on forming balanced student teams by considering academic performance, skills, learning styles, and individual interests.","projects.description4":"An AI-assisted recruitment workflow designed to support candidate screening, profile matching, ranking, and interview analysis.","projects.description5":"An end-to-end machine learning pipeline designed to streamline customer churn prediction, model tracking, API deployment, and monitoring.","projects.point1":"Analysed 110,246 social media posts and identified 64 topics using BERTopic, achieving a silhouette score of 0.783.","projects.point2":"Combined predictive modelling, RAG, and specialised AI-agent workflows; the peak-content prediction model achieved a ROC-AUC of 0.992.","projects.point3":"Built and deployed two Streamlit applications, reaching 300+ users and a 4.6/5 user rating.","projects.point4":"Implemented CV-job matching and rejection analysis features, with reported results of 85% and 78% respectively.","projects.point5":"Applied K-Means and hierarchical clustering to support data-driven student team formation.","projects.point6":"Improved team balance by 35% and reduced the team formation process time by 60%.","projects.point7":"Used a BERT-based approach for candidate-related text analysis, achieving a reported model accuracy of 92%.","projects.point8":"Combined semantic embeddings, candidate ranking, and interview transcription in an AI-assisted recruitment workflow.","projects.point9":"Integrated MLflow, Docker, and FastAPI to manage model experimentation and deployment.","projects.point10":"Added Prometheus and Grafana monitoring, reducing the model deployment cycle from two days to two hours.","projects.private1":"Professional project. Source code is not publicly linked.","projects.private2":"Professional project. Source code is not publicly available.","projects.source":"View source code <i class=\"bi bi-github\"></i>","experience.eyebrow":"Where I've contributed","experience.title":"Professional Experience","experience.role1":"Data Science & Generative AI Intern","experience.role2":"Machine Learning Project","experience.role3":"Data Analyst Intern","experience.role4":"IT Intern","experience.point1":"Worked on an AI-powered skincare trend intelligence solution using more than 110,000 social media posts from Instagram, TikTok, and YouTube.","experience.point2":"Developed machine learning and NLP workflows for topic discovery and content prediction, alongside a RAG assistant and specialised AI-agent workflows.","experience.point3":"Worked with Python, BERTopic, FastAPI, Angular, PostgreSQL, LangChain, Ollama, and related AI development tools.","experience.point4":"Evaluated AI-generated outputs for relevance, accuracy, consistency, and quality, refining prompts and workflows based on the results.","experience.point5":"Applied K-Means and hierarchical clustering to support balanced student team formation using multiple student attributes.","experience.point6":"Contributed to a process that improved team balance by 35% and reduced processing time by 60%.","experience.point7":"Worked with data from eight applications and developed Power BI dashboards covering more than 15 KPIs across four departments.","experience.point8":"Helped reduce reporting time by 70% through improved reporting and dashboard workflows.","experience.point9":"Assisted with IT deployment and system preparation tasks in a professional banking environment.","experience.point10":"Gained practical exposure to MDT/SCCM, PXE boot processes, and backup server operations.","education.eyebrow":"Academic background","education.title":"Education","education.degree":"Engineering Degree in Computer Science","education.exchange":"Exchange Studies in Computer Science","education.baccalaureate":"Baccalaureate in Mathematics","education.specialization":"Specialization in Data Science & Artificial Intelligence.","education.exchangeText":"Exchange study experience in Computer Science, complementing engineering studies with an international academic environment.","education.rank":"Academic ranking: Top 5% of the class.","education.project":"Final-year project: 18.85/20 (Excellent).","certs.eyebrow":"Continuous learning","certs.title":"Certifications & Training","certs.intro":"Selected certifications and courses in artificial intelligence, deep learning, cloud foundations, software technologies, and professional development.","certs.view":"<i class=\"bi bi-file-earmark-pdf\"></i> View Certificate","languages.eyebrow":"Communication","languages.title":"Languages","languages.arabic":"Native","languages.french":"C2 · Proficient","languages.english":"C1 · IELTS 7.0","languages.turkish":"B2 · Upper Intermediate","languages.german":"A2 · Currently learning","resume.title":"Want to know more about my experience?","resume.text":"Explore my CV for a closer look at my education, professional experience, technical skills, and selected projects.","resume.button":"View my CV <i class=\"bi bi-file-earmark-pdf\"></i>","contact.eyebrow":"Get in touch","contact.title":"Contact","contact.intro":"Interested in working together or discussing an opportunity? Feel free to reach out.","contact.email":"Email","contact.location":"Location","contact.resume":"Resume","contact.cvLink":"View or download my CV","contact.emailAddress":"siwar.taktakk@gmail.com","form.name":"Your name","form.email":"Your email","form.subject":"Subject","form.message":"Message","form.namePlaceholder":"Your name","form.emailPlaceholder":"name@example.com","form.subjectPlaceholder":"Subject","form.messagePlaceholder":"Write your message...","form.send":"Send message <i class=\"bi bi-send\"></i>","form.sending":"Sending... <i class=\"bi bi-hourglass-split\"></i>","form.success":"Thank you! Your message has been sent.","form.error":"Something went wrong. Please email me directly.","form.networkError":"Unable to send your message. Please email me directly.","footer.rights":"© <span id=\"current-year\"></span> Siwar Taktak. All rights reserved.","footer.design":"Designed with care.","meta.title":"Siwar Taktak | Computer Science Engineer","meta.description":"Portfolio of Siwar Taktak, Computer Science Engineer working across software engineering, data science, and artificial intelligence."},"de":{"nav.brand":"Warum mit mir arbeiten<span>?</span>","nav.home":"Startseite","nav.about":"Über mich","nav.skills":"Fähigkeiten","nav.projects":"Projekte","nav.experience":"Erfahrung","nav.education":"Ausbildung","nav.certifications":"Zertifikate","nav.contact":"Kontakt","nav.toggle":"Navigation umschalten","nav.backToTop":"Nach oben","hero.kicker":"Ingenieurin für Informatik","hero.description":"Ich arbeite an der Schnittstelle von Softwareentwicklung, Data Science und künstlicher Intelligenz und verwandle technische Ideen in praktische Lösungen.","hero.explore":"Meine Projekte ansehen <i class=\"bi bi-arrow-down-right\"></i>","hero.cv":"Lebenslauf ansehen <i class=\"bi bi-file-earmark-pdf\"></i>","hero.location":"<i class=\"bi bi-geo-alt\"></i> Wohnhaft in <strong>Deutschland</strong> · Offen für Junior-Positionen in Deutschland und Europa.","about.eyebrow":"Ein wenig über mich","about.title":"Über mich","about.intro":"Als Informatikingenieurin interessiere ich mich dafür, Technologien zu entwickeln, die nützlich, durchdacht und an realen Anforderungen orientiert sind.","about.paragraph1":"Ich bin kommunikativ, empathisch und aufgeschlossen und verfüge über ausgeprägte soziale und emotionale Kompetenzen. Ich lerne gerne neue Menschen kennen, verstehe unterschiedliche Perspektiven und arbeite gerne mit anderen zusammen.","about.paragraph2":"Ich passe mich schnell an neue Umgebungen an, ergreife bei Bedarf die Initiative und lerne gerne dazu. Bei allem, was ich tue, bringe ich eine positive Einstellung, Neugier und Flexibilität mit.","about.fact.degree":"Ingenieurabschluss","about.fact.rank":"Top 5 %","about.fact.international":"International","about.fact.multilingual":"Mehrsprachig","about.fact.degreeSub":"Informatik","about.fact.rankSub":"Platzierung im Jahrgang","about.fact.internationalSub":"Studienerfahrung in Deutschland","about.fact.multilingualSub":"Arabisch, Französisch, Englisch, Türkisch, Deutsch","skills.eyebrow":"Mein technisches Toolkit","skills.title":"Fähigkeiten & Technologien","skills.intro":"Technologien und Tools, mit denen ich in den Bereichen Softwareentwicklung, Data Science, Machine Learning und KI gearbeitet habe.","skills.category1":"Programmiersprachen","skills.category2":"KI & Machine Learning","skills.category3":"Generative KI & agentische Systeme","skills.category4":"Frontend-Entwicklung","skills.category5":"Backend & Datenbanken","skills.category6":"DevOps, MLOps & Tools","skills.category7":"Daten & Analytics","skills.category8":"Persönliche Kompetenzen","skills.soft1":"Kommunikation","skills.soft2":"Zusammenarbeit","skills.soft3":"Anpassungsfähigkeit","skills.soft4":"Kritisches Denken","skills.soft5":"Problemlösung","skills.soft6":"Analytisches Denken","skills.soft7":"Schnelle Auffassungsgabe","skills.soft8":"Empathie","projects.eyebrow":"Ausgewählte Arbeiten","projects.title":"Projekte","projects.intro":"Eine Auswahl von Projekten, in denen ich Softwareentwicklung, Data Science und KI auf praktische Fragestellungen angewendet habe.","projects.type1":"Berufliches Projekt · Data Science & GenAI","projects.type2":"NLP · Streamlit · Karriere-Technologie","projects.type3":"Berufliches Projekt · Machine Learning","projects.type4":"BERT · NLP · Agentische KI","projects.type5":"MLOps · Docker · Monitoring","projects.title1":"KI-gestützte Analyse von Hautpflege-Trends","projects.title2":"CV Tailor & Smart Rejection Analyzer","projects.title3":"Machine Learning für ausgewogene Studierendenteams","projects.title4":"Agentischer KI-Recruiting-Assistent","projects.title5":"End-to-End-MLOps-Pipeline zur Kundenabwanderung","projects.description1":"Eine KI-gestützte Lösung, die auf Basis von Social-Media-Daten aufkommende Hautpflege-Trends erkennt und Erkenntnisse in strukturierte, umsetzbare Content-Strategien überführt.","projects.description2":"Zwei NLP-gestützte Tools, die Jobsuchenden helfen, ihren Lebenslauf an Stellenbeschreibungen anzupassen und mögliche Gründe für Absagen besser zu verstehen.","projects.description3":"Ein Machine-Learning-Projekt zur Bildung ausgewogener Studierendenteams unter Berücksichtigung von Studienleistungen, Fähigkeiten, Lernstilen und individuellen Interessen.","projects.description4":"Ein KI-gestützter Recruiting-Workflow zur Unterstützung der Vorauswahl, Profilzuordnung, Bewertung und Interviewanalyse.","projects.description5":"Eine durchgängige Machine-Learning-Pipeline zur Optimierung der Kundenabwanderungsprognose, des Modell-Trackings, der API-Bereitstellung und des Monitorings.","projects.point1":"Analysierte 110.246 Social-Media-Beiträge und identifizierte mit BERTopic 64 Themen bei einem Silhouettenwert von 0,783.","projects.point2":"Kombinierte Prognosemodelle, RAG und spezialisierte KI-Agenten-Workflows; das Modell zur Vorhersage von Spitzeninhalten erreichte einen ROC-AUC-Wert von 0,992.","projects.point3":"Entwickelte und veröffentlichte zwei Streamlit-Anwendungen mit mehr als 300 Nutzenden und einer Bewertung von 4,6/5.","projects.point4":"Implementierte Funktionen zum Abgleich von Lebensläufen mit Stellenanzeigen und zur Analyse von Absagen mit berichteten Ergebnissen von 85 % bzw. 78 %.","projects.point5":"Setzte K-Means und hierarchisches Clustering für eine datenbasierte Bildung von Studierendenteams ein.","projects.point6":"Verbesserte die Team-Ausgewogenheit um 35 % und verkürzte die Dauer der Teambildung um 60 %.","projects.point7":"Nutzte einen BERT-basierten Ansatz zur Textanalyse von Bewerberprofilen und erreichte eine berichtete Modellgenauigkeit von 92 %.","projects.point8":"Kombinierte semantische Embeddings, Bewerber-Ranking und Interviewtranskription in einem KI-gestützten Recruiting-Workflow.","projects.point9":"Integrierte MLflow, Docker und FastAPI für das Management von Modellexperimenten und Bereitstellung.","projects.point10":"Ergänzte das Monitoring mit Prometheus und Grafana und verkürzte den Modellbereitstellungszyklus von zwei Tagen auf zwei Stunden.","projects.private1":"Berufliches Projekt. Der Quellcode ist nicht öffentlich verlinkt.","projects.private2":"Berufliches Projekt. Der Quellcode ist nicht öffentlich verfügbar.","projects.source":"Quellcode ansehen <i class=\"bi bi-github\"></i>","experience.eyebrow":"Meine bisherigen Erfahrungen","experience.title":"Berufserfahrung","experience.role1":"Praktikantin Data Science & Generative KI","experience.role2":"Machine-Learning-Projekt","experience.role3":"Praktikantin Data Analytics","experience.role4":"IT-Praktikantin","experience.point1":"Arbeitete an einer KI-gestützten Lösung zur Analyse von Hautpflege-Trends auf Basis von mehr als 110.000 Social-Media-Beiträgen von Instagram, TikTok und YouTube.","experience.point2":"Entwickelte Machine-Learning- und NLP-Workflows zur Themenfindung und Content-Prognose sowie einen RAG-Assistenten und spezialisierte KI-Agenten-Workflows.","experience.point3":"Arbeitete mit Python, BERTopic, FastAPI, Angular, PostgreSQL, LangChain, Ollama und weiteren KI-Entwicklungstools.","experience.point4":"Bewertete KI-generierte Ergebnisse hinsichtlich Relevanz, Genauigkeit, Konsistenz und Qualität und verbesserte darauf basierend Prompts und Workflows.","experience.point5":"Setzte K-Means und hierarchisches Clustering ein, um anhand verschiedener Studierendenmerkmale ausgewogene Teams zu bilden.","experience.point6":"Wirkte an einem Prozess mit, der die Team-Ausgewogenheit um 35 % verbesserte und die Bearbeitungszeit um 60 % reduzierte.","experience.point7":"Arbeitete mit Daten aus acht Anwendungen und entwickelte Power-BI-Dashboards mit mehr als 15 KPIs für vier Abteilungen.","experience.point8":"Half durch verbesserte Reporting- und Dashboard-Workflows, die Berichtszeit um 70 % zu reduzieren.","experience.point9":"Unterstützte IT-Bereitstellungs- und Systemvorbereitungsaufgaben in einem professionellen Bankenumfeld.","experience.point10":"Sammelte praktische Erfahrungen mit MDT/SCCM, PXE-Boot-Prozessen und Backup-Server-Betrieb.","education.eyebrow":"Akademischer Hintergrund","education.title":"Ausbildung","education.degree":"Ingenieurabschluss in Informatik","education.exchange":"Austauschstudium Informatik","education.baccalaureate":"Abitur mit Schwerpunkt Mathematik","education.specialization":"Schwerpunkt Data Science & Künstliche Intelligenz.","education.exchangeText":"Austauschstudium im Fach Informatik, das das Ingenieurstudium durch Erfahrungen in einem internationalen akademischen Umfeld ergänzte.","education.rank":"Platzierung im Jahrgang: Top 5 %.","education.project":"Abschlussprojekt: 18,85/20 (Ausgezeichnet).","certs.eyebrow":"Kontinuierliches Lernen","certs.title":"Zertifikate & Weiterbildungen","certs.intro":"Ausgewählte Zertifikate und Kurse in künstlicher Intelligenz, Deep Learning, Cloud-Grundlagen, Softwaretechnologien und beruflicher Entwicklung.","certs.view":"<i class=\"bi bi-file-earmark-pdf\"></i> Zertifikat ansehen","languages.eyebrow":"Kommunikation","languages.title":"Sprachen","languages.arabic":"Muttersprache","languages.french":"C2 · Kompetent","languages.english":"C1 · IELTS 7.0","languages.turkish":"B2 · Gute Mittelstufe","languages.german":"A2 · Lerne ich derzeit","resume.title":"Möchten Sie mehr über meine Erfahrung erfahren?","resume.text":"In meinem Lebenslauf finden Sie weitere Informationen zu meiner Ausbildung, Berufserfahrung, meinen technischen Fähigkeiten und ausgewählten Projekten.","resume.button":"Lebenslauf ansehen <i class=\"bi bi-file-earmark-pdf\"></i>","contact.eyebrow":"Kontakt aufnehmen","contact.title":"Kontakt","contact.intro":"Sie möchten zusammenarbeiten oder eine Möglichkeit besprechen? Schreiben Sie mir gerne.","contact.email":"E-Mail","contact.location":"Standort","contact.resume":"Lebenslauf","contact.cvLink":"Lebenslauf ansehen oder herunterladen","contact.emailAddress":"siwar.taktakk@gmail.com","form.name":"Ihr Name","form.email":"Ihre E-Mail-Adresse","form.subject":"Betreff","form.message":"Nachricht","form.namePlaceholder":"Ihr Name","form.emailPlaceholder":"name@beispiel.de","form.subjectPlaceholder":"Betreff","form.messagePlaceholder":"Schreiben Sie Ihre Nachricht ...","form.send":"Nachricht senden <i class=\"bi bi-send\"></i>","form.sending":"Wird gesendet ... <i class=\"bi bi-hourglass-split\"></i>","form.success":"Vielen Dank! Ihre Nachricht wurde gesendet.","form.error":"Etwas ist schiefgelaufen. Bitte schreiben Sie mir direkt eine E-Mail.","form.networkError":"Ihre Nachricht konnte nicht gesendet werden. Bitte schreiben Sie mir direkt eine E-Mail.","footer.rights":"© <span id=\"current-year\"></span> Siwar Taktak. Alle Rechte vorbehalten.","footer.design":"Mit Sorgfalt gestaltet.","meta.title":"Siwar Taktak | Informatikingenieurin","meta.description":"Portfolio von Siwar Taktak, Informatikingenieurin mit Schwerpunkt Softwareentwicklung, Data Science und künstliche Intelligenz."},"fr":{"nav.brand":"Pourquoi travailler avec moi<span>?</span>","nav.home":"Accueil","nav.about":"À propos","nav.skills":"Compétences","nav.projects":"Projets","nav.experience":"Expérience","nav.education":"Formation","nav.certifications":"Certifications","nav.contact":"Contact","nav.toggle":"Afficher la navigation","nav.backToTop":"Retour en haut","hero.kicker":"Ingénieure en informatique","hero.description":"Je travaille à la croisée du génie logiciel, de la data science et de l’intelligence artificielle, en transformant des idées techniques en solutions concrètes.","hero.explore":"Découvrir mes projets <i class=\"bi bi-arrow-down-right\"></i>","hero.cv":"Voir mon CV <i class=\"bi bi-file-earmark-pdf\"></i>","hero.location":"<i class=\"bi bi-geo-alt\"></i> Basée en <strong>Allemagne</strong> · Ouverte aux opportunités junior en Allemagne et en Europe.","about.eyebrow":"Quelques mots sur moi","about.title":"À propos","about.intro":"Ingénieure en informatique, je m’intéresse à la création de technologies utiles, réfléchies et adaptées aux besoins du monde réel.","about.paragraph1":"Je suis une personne communicative, empathique et ouverte, dotée d’une bonne intelligence sociale et émotionnelle. J’aime rencontrer de nouvelles personnes, comprendre différents points de vue et collaborer avec les autres.","about.paragraph2":"Je m’adapte rapidement à de nouveaux environnements, prends des initiatives lorsque nécessaire et apprécie sincèrement apprendre. Dans tout ce que j’entreprends, j’apporte une attitude positive, de la curiosité et de la flexibilité.","about.fact.degree":"Diplôme d’ingénieur","about.fact.rank":"Top 5 %","about.fact.international":"International","about.fact.multilingual":"Multilingue","about.fact.degreeSub":"Informatique","about.fact.rankSub":"Classement de promotion","about.fact.internationalSub":"Expérience d’études en Allemagne","about.fact.multilingualSub":"Arabe, français, anglais, turc, allemand","skills.eyebrow":"Ma boîte à outils technique","skills.title":"Compétences & technologies","skills.intro":"Technologies et outils utilisés dans le développement logiciel, la data science, le machine learning et les projets d’IA.","skills.category1":"Langages de programmation","skills.category2":"IA & machine learning","skills.category3":"IA générative & systèmes agentiques","skills.category4":"Développement frontend","skills.category5":"Backend & bases de données","skills.category6":"DevOps, MLOps & outils","skills.category7":"Données & analytique","skills.category8":"Compétences professionnelles","skills.soft1":"Communication","skills.soft2":"Collaboration","skills.soft3":"Adaptabilité","skills.soft4":"Esprit critique","skills.soft5":"Résolution de problèmes","skills.soft6":"Esprit analytique","skills.soft7":"Capacité d’apprentissage","skills.soft8":"Empathie","projects.eyebrow":"Sélection de projets","projects.title":"Projets","projects.intro":"Une sélection de projets dans lesquels j’ai appliqué le génie logiciel, la data science et l’IA à des problématiques concrètes.","projects.type1":"Projet professionnel · Data Science & GenAI","projects.type2":"NLP · Streamlit · Technologie de carrière","projects.type3":"Projet professionnel · Machine learning","projects.type4":"BERT · NLP · IA agentique","projects.type5":"MLOps · Docker · Supervision","projects.title1":"Analyse des tendances skincare par l’IA","projects.title2":"CV Tailor & Smart Rejection Analyzer","projects.title3":"Machine learning pour des équipes étudiantes équilibrées","projects.title4":"Assistant de recrutement basé sur l’IA agentique","projects.title5":"Pipeline MLOps de prédiction du churn de bout en bout","projects.description1":"Une solution basée sur l’IA qui détecte les tendances émergentes en matière de skincare à partir des réseaux sociaux et transforme les insights en stratégies de contenu structurées et exploitables.","projects.description2":"Deux outils NLP qui aident les candidats à adapter leur CV aux offres d’emploi et à mieux comprendre les raisons possibles d’un refus de candidature.","projects.description3":"Un projet de machine learning visant à former des équipes étudiantes équilibrées en tenant compte des résultats académiques, des compétences, des styles d’apprentissage et des intérêts individuels.","projects.description4":"Un workflow de recrutement assisté par l’IA pour faciliter la présélection, la correspondance des profils, le classement et l’analyse des entretiens.","projects.description5":"Un pipeline de machine learning de bout en bout conçu pour optimiser la prédiction du churn, le suivi des modèles, le déploiement d’API et la supervision.","projects.point1":"Analyse de 110 246 publications sur les réseaux sociaux et identification de 64 thèmes avec BERTopic, pour un score de silhouette de 0,783.","projects.point2":"Combinaison de modèles prédictifs, de RAG et de workflows spécialisés d’agents IA ; le modèle de prédiction des contenus performants a atteint un ROC-AUC de 0,992.","projects.point3":"Développement et déploiement de deux applications Streamlit, utilisées par plus de 300 personnes et notées 4,6/5.","projects.point4":"Mise en place de fonctionnalités de correspondance CV-offre et d’analyse des refus, avec des résultats rapportés de 85 % et 78 % respectivement.","projects.point5":"Application de K-Means et du clustering hiérarchique pour soutenir la formation d’équipes étudiantes basée sur les données.","projects.point6":"Amélioration de l’équilibre des équipes de 35 % et réduction de 60 % du temps nécessaire à leur formation.","projects.point7":"Utilisation d’une approche basée sur BERT pour l’analyse de textes liés aux candidatures, avec une précision rapportée de 92 %.","projects.point8":"Combinaison d’embeddings sémantiques, de classement des candidats et de transcription d’entretiens dans un workflow de recrutement assisté par l’IA.","projects.point9":"Intégration de MLflow, Docker et FastAPI pour gérer les expérimentations et le déploiement des modèles.","projects.point10":"Ajout du monitoring avec Prometheus et Grafana, réduisant le cycle de déploiement du modèle de deux jours à deux heures.","projects.private1":"Projet professionnel. Le code source n’est pas publié.","projects.private2":"Projet professionnel. Le code source n’est pas disponible publiquement.","projects.source":"Voir le code source <i class=\"bi bi-github\"></i>","experience.eyebrow":"Mes expériences","experience.title":"Expérience professionnelle","experience.role1":"Stagiaire Data Science & IA générative","experience.role2":"Projet de machine learning","experience.role3":"Stagiaire Data Analyst","experience.role4":"Stagiaire informatique","experience.point1":"Participation à une solution d’analyse des tendances skincare basée sur l’IA, à partir de plus de 110 000 publications Instagram, TikTok et YouTube.","experience.point2":"Développement de workflows de machine learning et de NLP pour la découverte de thèmes et la prédiction de contenus, ainsi que d’un assistant RAG et de workflows spécialisés d’agents IA.","experience.point3":"Utilisation de Python, BERTopic, FastAPI, Angular, PostgreSQL, LangChain, Ollama et d’autres outils de développement IA.","experience.point4":"Évaluation des résultats générés par l’IA selon leur pertinence, leur exactitude, leur cohérence et leur qualité, puis amélioration des prompts et workflows.","experience.point5":"Application de K-Means et du clustering hiérarchique pour former des équipes étudiantes équilibrées à partir de plusieurs caractéristiques.","experience.point6":"Contribution à un processus ayant amélioré l’équilibre des équipes de 35 % et réduit le temps de traitement de 60 %.","experience.point7":"Analyse de données issues de huit applications et création de tableaux de bord Power BI couvrant plus de 15 KPI pour quatre départements.","experience.point8":"Contribution à une réduction de 70 % du temps de reporting grâce à l’amélioration des processus et tableaux de bord.","experience.point9":"Assistance aux tâches de déploiement informatique et de préparation des systèmes dans un environnement bancaire professionnel.","experience.point10":"Acquisition d’une expérience pratique de MDT/SCCM, des processus PXE boot et des opérations de serveurs de sauvegarde.","education.eyebrow":"Parcours académique","education.title":"Formation","education.degree":"Diplôme d’ingénieur en informatique","education.exchange":"Échange universitaire en informatique","education.baccalaureate":"Baccalauréat en mathématiques","education.specialization":"Spécialisation en Data Science & Intelligence Artificielle.","education.exchangeText":"Expérience d’échange universitaire en informatique, complétant le cursus d’ingénieur dans un environnement académique international.","education.rank":"Classement académique : top 5 % de la promotion.","education.project":"Projet de fin d’études : 18,85/20 (Excellent).","certs.eyebrow":"Apprentissage continu","certs.title":"Certifications & formations","certs.intro":"Sélection de certifications et formations en intelligence artificielle, deep learning, fondamentaux du cloud, technologies logicielles et développement professionnel.","certs.view":"<i class=\"bi bi-file-earmark-pdf\"></i> Voir le certificat","languages.eyebrow":"Communication","languages.title":"Langues","languages.arabic":"Langue maternelle","languages.french":"C2 · Maîtrise","languages.english":"C1 · IELTS 7.0","languages.turkish":"B2 · Intermédiaire avancé","languages.german":"A2 · En cours d’apprentissage","resume.title":"Envie d’en savoir plus sur mon parcours ?","resume.text":"Consultez mon CV pour découvrir plus en détail ma formation, mon expérience professionnelle, mes compétences techniques et une sélection de projets.","resume.button":"Voir mon CV <i class=\"bi bi-file-earmark-pdf\"></i>","contact.eyebrow":"Restons en contact","contact.title":"Contact","contact.intro":"Vous souhaitez collaborer ou échanger au sujet d’une opportunité ? N’hésitez pas à me contacter.","contact.email":"E-mail","contact.location":"Localisation","contact.resume":"CV","contact.cvLink":"Voir ou télécharger mon CV","contact.emailAddress":"siwar.taktakk@gmail.com","form.name":"Votre nom","form.email":"Votre adresse e-mail","form.subject":"Objet","form.message":"Message","form.namePlaceholder":"Votre nom","form.emailPlaceholder":"nom@exemple.fr","form.subjectPlaceholder":"Objet","form.messagePlaceholder":"Écrivez votre message...","form.send":"Envoyer le message <i class=\"bi bi-send\"></i>","form.sending":"Envoi en cours... <i class=\"bi bi-hourglass-split\"></i>","form.success":"Merci ! Votre message a bien été envoyé.","form.error":"Une erreur est survenue. Veuillez m’envoyer un e-mail directement.","form.networkError":"Impossible d’envoyer votre message. Veuillez m’envoyer un e-mail directement.","footer.rights":"© <span id=\"current-year\"></span> Siwar Taktak. Tous droits réservés.","footer.design":"Conçu avec soin.","meta.title":"Siwar Taktak | Ingénieure en informatique","meta.description":"Portfolio de Siwar Taktak, ingénieure en informatique spécialisée en génie logiciel, data science et intelligence artificielle."}};
 
-  <a href="#home" class="back-to-top" id="back-to-top" aria-label="Back to top">
-    <i class="bi bi-arrow-up"></i>
-  </a>
-
-  <!-- Bootstrap JS -->
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-
-  <script>
+let currentLanguage = 'en';
+function applyLanguage(language) {
+  if (!translations[language]) language = 'en';
+  currentLanguage = language;
+  document.documentElement.lang = language;
+  document.querySelectorAll('[data-i18n]').forEach((element) => {
+    const value = translations[language][element.dataset.i18n];
+    if (typeof value === 'string') element.innerHTML = value;
+  });
+  document.querySelectorAll('[data-i18n-placeholder]').forEach((element) => {
+    const value = translations[language][element.dataset.i18nPlaceholder];
+    if (typeof value === 'string') element.placeholder = value;
+  });
+  document.querySelectorAll('[data-i18n-aria]').forEach((element) => {
+    const value = translations[language][element.dataset.i18nAria];
+    if (typeof value === 'string') element.setAttribute('aria-label', value);
+  });
+  const description = document.querySelector('meta[name="description"]');
+  if (description && translations[language]['meta.description']) description.content = translations[language]['meta.description'];
+  const yearElement = document.getElementById('current-year');
+  if (yearElement) yearElement.textContent = new Date().getFullYear();
+  document.querySelectorAll('.language-btn').forEach((button) => {
+    const active = button.dataset.language === language;
+    button.classList.toggle('active', active);
+    button.setAttribute('aria-pressed', String(active));
+  });
+  try { localStorage.setItem('siwarPortfolioLanguage', language); } catch (error) {}
+}
+window.changeLanguage = applyLanguage;
+document.querySelectorAll('.language-btn').forEach((button) => button.addEventListener('click', () => applyLanguage(button.dataset.language)));
+let savedLanguage = 'en';
+try { savedLanguage = localStorage.getItem('siwarPortfolioLanguage') || 'en'; } catch (error) {}
+applyLanguage(savedLanguage);
+</script><script>
     // Current year
     document.getElementById("current-year").textContent =
       new Date().getFullYear();
@@ -1821,7 +1683,7 @@
 
       submitButton.disabled = true;
       submitButton.innerHTML =
-        'Sending... <i class="bi bi-hourglass-split"></i>';
+        translations[currentLanguage].form.sending;
 
       formStatus.textContent = "";
 
@@ -1836,27 +1698,26 @@
 
         if (response.ok) {
           formStatus.textContent =
-            "Thank you! Your message has been sent.";
+            translations[currentLanguage].form.success;
           formStatus.style.color = "#3c6849";
           contactForm.reset();
         } else {
           formStatus.textContent =
-            "Something went wrong. Please email me directly.";
+            translations[currentLanguage].form.error;
           formStatus.style.color = "#9b3d32";
         }
 
       } catch (error) {
         formStatus.textContent =
-          "Unable to send your message. Please email me directly.";
+          translations[currentLanguage].form.networkError;
         formStatus.style.color = "#9b3d32";
 
       } finally {
         submitButton.disabled = false;
         submitButton.innerHTML =
-          'Send message <i class="bi bi-send"></i>';
+          translations[currentLanguage].form.send;
       }
     });
   </script>
-
 </body>
 </html>
