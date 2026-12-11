@@ -235,21 +235,20 @@
 
     /* Hero photo: fixed portrait ratio + frame that always matches the photo size */
     .hero-image-wrap {
-      position: relative;
-      width: 100%;
-      max-width: 360px;
-      margin: 20px auto 36px;
-    }
+  position: relative;
+  width: 100%;
+  max-width: 360px;
+  margin: 32px auto;
+}
 
     .hero-image-wrap::before {
-      position: absolute;
-      inset: 0;
-      z-index: 0;
-      border: 2px solid var(--green);
-      border-radius: 12px;
-      transform: translate(16px, 16px);
-      content: "";
-    }
+  position: absolute;
+  inset: -14px;
+  z-index: 0;
+  border: 2px solid var(--green);
+  border-radius: 18px;
+  content: "";
+}
 
     .hero-image {
       position: relative;
@@ -765,8 +764,9 @@
       }
 
       .hero-image-wrap::before {
-        transform: translate(11px, 11px);
-      }
+  inset: -10px;
+  border-radius: 16px;
+}
 
       .about-facts {
         grid-template-columns: 1fr 1fr;
