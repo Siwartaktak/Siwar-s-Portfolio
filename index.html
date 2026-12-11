@@ -854,7 +854,7 @@
 <a class="btn-main" data-i18n="hero.explore" href="#projects">
                   Explore my work <i class="bi bi-arrow-down-right"></i>
 </a>
-<a class="btn-outline-main" data-i18n="hero.cv" href="assets/img/Resume/Siwar_Taktak.pdf" rel="noopener" target="_blank">
+<a class="btn-outline-main" data-i18n="hero.cv" href="assets/img/Resume/Siwar_Taktak.pdf" data-resume-link rel="noopener" target="_blank">
                   View CV <i class="bi bi-file-earmark-pdf"></i>
 </a>
 </div>
@@ -1500,7 +1500,7 @@
               </p>
 </div>
 <div class="col-lg-4 text-lg-end">
-<a class="btn-main" data-i18n="resume.button" href="assets/img/Resume/Siwar_Taktak.pdf" rel="noopener" target="_blank">
+<a class="btn-main" data-i18n="resume.button" href="assets/img/Resume/Siwar_Taktak.pdf" data-resume-link rel="noopener" target="_blank">
                 View my CV <i class="bi bi-file-earmark-pdf"></i>
 </a>
 </div>
@@ -1545,7 +1545,7 @@
 <i class="bi bi-file-earmark-person"></i>
 <h3 data-i18n="contact.resume">Resume</h3>
 <p>
-<a data-i18n="contact.cvLink" href="assets/img/Resume/Siwar_Taktak.pdf" rel="noopener" target="_blank">
+<a data-i18n="contact.cvLink" href="assets/img/Resume/Siwar_Taktak.pdf" data-resume-link rel="noopener" target="_blank">
                       View or download my CV
                     </a>
 </p>
@@ -1618,6 +1618,14 @@ function applyLanguage(language) {
   if (!translations[language]) language = 'en';
   currentLanguage = language;
   document.documentElement.lang = language;
+  const resumeFiles = {
+    en: 'assets/img/Resume/Siwar_Taktak.pdf',
+    de: 'assets/img/Resume/Siwar_Taktak_DE.pdf',
+    fr: 'assets/img/Resume/Siwar_Taktak_FR.pdf'
+  };
+  document.querySelectorAll('[data-resume-link]').forEach((link) => {
+    link.href = resumeFiles[language] || resumeFiles.en;
+  });
   document.querySelectorAll('[data-i18n]').forEach((element) => {
     const value = translations[language][element.dataset.i18n];
     if (typeof value === 'string') element.innerHTML = value;
