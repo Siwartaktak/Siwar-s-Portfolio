@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 
@@ -234,31 +233,34 @@
       color: var(--green);
     }
 
+    /* Hero photo: fixed portrait ratio + frame that always matches the photo size */
     .hero-image-wrap {
       position: relative;
-      max-width: 390px;
-      margin: 20px auto;
+      width: 100%;
+      max-width: 360px;
+      margin: 20px auto 36px;
     }
 
     .hero-image-wrap::before {
       position: absolute;
-      top: 22px;
-      right: -20px;
-      bottom: -20px;
-      left: 20px;
+      inset: 0;
       z-index: 0;
       border: 2px solid var(--green);
       border-radius: 12px;
+      transform: translate(16px, 16px);
       content: "";
     }
 
     .hero-image {
       position: relative;
       z-index: 1;
+      display: block;
       width: 100%;
-      max-height: 470px;
+      height: auto;
+      aspect-ratio: 4 / 5;
       border-radius: 12px;
       object-fit: cover;
+      object-position: center 30%;
       box-shadow: var(--shadow);
     }
 
@@ -270,10 +272,13 @@
     }
 
     .about-photo {
+      display: block;
       width: 100%;
-      max-height: 480px;
+      height: auto;
+      aspect-ratio: 4 / 5;
       border-radius: 10px;
       object-fit: cover;
+      object-position: center 30%;
       box-shadow: var(--shadow);
     }
 
@@ -759,6 +764,10 @@
         margin-top: 40px;
       }
 
+      .hero-image-wrap::before {
+        transform: translate(11px, 11px);
+      }
+
       .about-facts {
         grid-template-columns: 1fr 1fr;
       }
@@ -828,12 +837,11 @@
               </p>
 
               <div class="d-flex flex-wrap gap-3">
-                <a href="https://siwar-taktak-portfolio.netlify.app/#projects"
-                   class="btn-main">
-                  Explore my work <i class="bi bi-arrow-up-right"></i>
+                <a href="#projects" class="btn-main">
+                  Explore my work <i class="bi bi-arrow-down-right"></i>
                 </a>
 
-                <a href="assets/docs/Siwar_Taktak.pdf"
+                <a href="assets/img/Resume/Siwar_Taktak.pdf"
                    class="btn-outline-main" target="_blank" rel="noopener">
                   View CV <i class="bi bi-file-earmark-pdf"></i>
                 </a>
@@ -852,7 +860,7 @@
               <img
                 src="assets/img/profile/gradu_siwar.jpeg"
                 class="hero-image"
-                alt="Siwar Taktak"
+                alt="Siwar Taktak at her graduation"
                 loading="eager">
             </div>
           </div>
@@ -889,30 +897,16 @@
           <div class="col-lg-7 about-copy">
 
             <p>
-              I recently completed my Engineering Degree in Computer Science,
-              specializing in Data Science and Artificial Intelligence at ESPRIT
-              in Tunisia. My academic journey also included an exchange year in
-              Computer Science at Philipps-Universität Marburg in Germany.
+              I'm a communicative, empathetic and open person with strong social
+              and emotional intelligence. I enjoy meeting new people, understanding
+              different perspectives and working together with others.
             </p>
 
             <p>
-              My experience spans data analysis, machine learning, generative AI,
-              and software development. During my internship at FOREO, I worked on
-              an AI-powered solution for skincare trend intelligence, combining
-              social media analytics, machine learning, retrieval-augmented generation,
-              and agent-based workflows.
+              I adapt quickly to new environments, take initiative when needed and
+              genuinely enjoy learning new things. In everything I do, I bring a
+              positive attitude, curiosity and flexibility.
             </p>
-
-            <p>
-              Beyond the technical side, I value clear communication, collaboration,
-              adaptability, and the ability to understand the people who will
-              ultimately use the technology.
-            </p>
-
-            <div class="about-highlight">
-              I enjoy learning quickly, asking the right questions, and connecting
-              analytical thinking with practical software solutions.
-            </div>
 
             <div class="about-facts">
 
@@ -1192,7 +1186,7 @@
                 </ul>
 
                 <a class="project-link"
-                   href="https://github.com/Siwartaktak/smart-cv-tailor-analyzer.git"
+                   href="https://github.com/Siwartaktak/smart-cv-tailor-analyzer"
                    target="_blank" rel="noopener">
                   View source code <i class="bi bi-github"></i>
                 </a>
@@ -1255,6 +1249,12 @@
                   <li>Used a BERT-based approach for candidate-related text analysis, achieving a reported model accuracy of 92%.</li>
                   <li>Combined semantic embeddings, candidate ranking, and interview transcription in an AI-assisted recruitment workflow.</li>
                 </ul>
+
+                <a class="project-link"
+                   href="https://github.com/Siwartaktak/HR-Agent"
+                   target="_blank" rel="noopener">
+                  View source code <i class="bi bi-github"></i>
+                </a>
               </div>
             </article>
           </div>
@@ -1283,6 +1283,12 @@
                   <li>Integrated MLflow, Docker, and FastAPI to manage model experimentation and deployment.</li>
                   <li>Added Prometheus and Grafana monitoring, reducing the model deployment cycle from two days to two hours.</li>
                 </ul>
+
+                <a class="project-link"
+                   href="https://github.com/Siwartaktak/Customer-Churn-Prediction"
+                   target="_blank" rel="noopener">
+                  View source code <i class="bi bi-github"></i>
+                </a>
               </div>
             </article>
           </div>
@@ -1413,10 +1419,10 @@
           <div class="col-md-6 col-lg-4">
             <div class="cert-card">
               <i class="bi bi-patch-check cert-icon"></i>
-              <h3>LLM Engineering in Practice: Streamlit and OpenAI</h3>
+              <h3>AI Agents Architecture</h3>
               <p>365 Data Science · November 2026</p>
               <a class="btn-outline-main"
-                 href="assets/certificates/llm-engineering-in-practice.pdf"
+                 href="assets/img/certificates/ai-agents-architecture-ceritf.pdf"
                  target="_blank" rel="noopener">
                 <i class="bi bi-file-earmark-pdf"></i> View Certificate
               </a>
@@ -1427,10 +1433,10 @@
           <div class="col-md-6 col-lg-4">
             <div class="cert-card">
               <i class="bi bi-patch-check cert-icon"></i>
-              <h3>AI Agents Architecture</h3>
+              <h3>AI Agents in Practice</h3>
               <p>365 Data Science · November 2026</p>
               <a class="btn-outline-main"
-                 href="assets/certificates/ai-agents-architecture-ceritf.pdf"
+                 href="assets/img/certificates/ai-agents-in-practice-certif.pdf"
                  target="_blank" rel="noopener">
                 <i class="bi bi-file-earmark-pdf"></i> View Certificate
               </a>
@@ -1441,10 +1447,10 @@
           <div class="col-md-6 col-lg-4">
             <div class="cert-card">
               <i class="bi bi-patch-check cert-icon"></i>
-              <h3>AI Agents in Practice</h3>
-              <p>365 Data Science · November 2026</p>
+              <h3>AI in Advertising</h3>
+              <p>Course certificate</p>
               <a class="btn-outline-main"
-                 href="assets/certificates/ai-agents-in-practice-certif.pdf"
+                 href="assets/img/certificates/AI%20ads.pdf"
                  target="_blank" rel="noopener">
                 <i class="bi bi-file-earmark-pdf"></i> View Certificate
               </a>
@@ -1458,7 +1464,7 @@
               <h3>Building Transformer-Based NLP Applications</h3>
               <p>Hugging Face · October 2025</p>
               <a class="btn-outline-main"
-                 href="assets/certificates/building-transformer-based-nlp-applications.pdf"
+                 href="assets/img/certificates/NLP%20Certif.pdf"
                  target="_blank" rel="noopener">
                 <i class="bi bi-file-earmark-pdf"></i> View Certificate
               </a>
@@ -1472,7 +1478,7 @@
               <h3>Fundamentals of Deep Learning</h3>
               <p>NVIDIA · October 2025</p>
               <a class="btn-outline-main"
-                 href="assets/certificates/fundamentals-of-deep-learning.pdf"
+                 href="assets/img/certificates/Deep%20learning%20certificate.pdf"
                  target="_blank" rel="noopener">
                 <i class="bi bi-file-earmark-pdf"></i> View Certificate
               </a>
@@ -1486,7 +1492,7 @@
               <h3>AWS Academy Cloud Foundations</h3>
               <p>AWS Academy · October 2025</p>
               <a class="btn-outline-main"
-                 href="assets/certificates/aws-academy-cloud-foundations.pdf"
+                 href="assets/img/certificates/AWS_Academy_Graduate___Cloud_Foundations___Training_Badge_Badge20251021-31-mo9mec.pdf"
                  target="_blank" rel="noopener">
                 <i class="bi bi-file-earmark-pdf"></i> View Certificate
               </a>
@@ -1497,10 +1503,10 @@
           <div class="col-md-6 col-lg-4">
             <div class="cert-card">
               <i class="bi bi-patch-check cert-icon"></i>
-              <h3>Introduction to Docker</h3>
+              <h3>RAG with LangChain</h3>
               <p>DataScientist.fr · February 2025</p>
               <a class="btn-outline-main"
-                 href="assets/certificates/introduction-to-docker.pdf"
+                 href="assets/img/certificates/Introduction_au_RAG_avec_LangChain_Taktak_Siwar_certificat.pdf"
                  target="_blank" rel="noopener">
                 <i class="bi bi-file-earmark-pdf"></i> View Certificate
               </a>
@@ -1511,10 +1517,10 @@
           <div class="col-md-6 col-lg-4">
             <div class="cert-card">
               <i class="bi bi-patch-check cert-icon"></i>
-              <h3>RAG with LangChain</h3>
+              <h3>Introduction to Docker</h3>
               <p>DataScientist.fr · February 2025</p>
               <a class="btn-outline-main"
-                 href="assets/certificates/rag-with-langchain.pdf"
+                 href="assets/img/certificates/Introduction_%C3%A0_Docker_Taktak_Siwar_certificat.pdf"
                  target="_blank" rel="noopener">
                 <i class="bi bi-file-earmark-pdf"></i> View Certificate
               </a>
@@ -1528,7 +1534,7 @@
               <h3>Kubernetes Fundamentals</h3>
               <p>DataScientist.fr · February 2025</p>
               <a class="btn-outline-main"
-                 href="assets/certificates/kubernetes-fundamentals.pdf"
+                 href="assets/img/certificates/Fondamentaux_Kubernetes_Taktak_Siwar_certificat.pdf"
                  target="_blank" rel="noopener">
                 <i class="bi bi-file-earmark-pdf"></i> View Certificate
               </a>
@@ -1539,10 +1545,10 @@
           <div class="col-md-6 col-lg-4">
             <div class="cert-card">
               <i class="bi bi-patch-check cert-icon"></i>
-              <h3>AI and Microsoft Technologies Conference</h3>
-              <p>NMTC · 2023 · MLOps and Autonomous Telecommunications</p>
+              <h3>Introduction to Cybersecurity</h3>
+              <p>Course certificate</p>
               <a class="btn-outline-main"
-                 href="assets/certificates/nmtc-ai-microsoft-technologies.pdf"
+                 href="assets/img/certificates/Intro%20to%20cybersecurity%20course%20certif.pdf"
                  target="_blank" rel="noopener">
                 <i class="bi bi-file-earmark-pdf"></i> View Certificate
               </a>
@@ -1556,7 +1562,21 @@
               <h3>Emotional and Social Intelligence</h3>
               <p>Coursera · December 2023</p>
               <a class="btn-outline-main"
-                 href="assets/certificates/emotional-and-social-intelligence.pdf"
+                 href="assets/img/certificates/Emotional%26SocialIntelligence.pdf"
+                 target="_blank" rel="noopener">
+                <i class="bi bi-file-earmark-pdf"></i> View Certificate
+              </a>
+            </div>
+          </div>
+
+          <!-- 12 -->
+          <div class="col-md-6 col-lg-4">
+            <div class="cert-card">
+              <i class="bi bi-patch-check cert-icon"></i>
+              <h3>Introduction to Psychology</h3>
+              <p>Course certificate</p>
+              <a class="btn-outline-main"
+                 href="assets/img/certificates/Intro%20to%20psychology.pdf"
                  target="_blank" rel="noopener">
                 <i class="bi bi-file-earmark-pdf"></i> View Certificate
               </a>
@@ -1626,7 +1646,7 @@
             </div>
 
             <div class="col-lg-4 text-lg-end">
-              <a href="assets/docs/Siwar_Taktak.pdf"
+              <a href="assets/img/Resume/Siwar_Taktak.pdf"
                  class="btn-main" target="_blank" rel="noopener">
                 View my CV <i class="bi bi-file-earmark-pdf"></i>
               </a>
@@ -1680,7 +1700,7 @@
                   <i class="bi bi-file-earmark-person"></i>
                   <h3>Resume</h3>
                   <p>
-                    <a href="assets/docs/Siwar_Taktak.pdf" target="_blank" rel="noopener">
+                    <a href="assets/img/Resume/Siwar_Taktak.pdf" target="_blank" rel="noopener">
                       View or download my CV
                     </a>
                   </p>
