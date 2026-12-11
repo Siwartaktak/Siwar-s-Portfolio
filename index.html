@@ -3,30 +3,23 @@
 <html lang="en">
 
 <head>
-  <meta charset="utf-8">
-  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <title>Siwar Taktak | Computer Science Engineer</title>
-  <meta name="description"
-    content="Portfolio of Siwar Taktak, Computer Science Engineer focused on software engineering, data science, and applied AI.">
-  <meta name="keywords"
-    content="Siwar Taktak, Computer Science Engineer, Software Engineering, Data Science, Artificial Intelligence, Machine Learning">
+  <meta name="description" content="Portfolio of Siwar Taktak, Computer Science Engineer working across software engineering, data science, and artificial intelligence.">
   <meta name="author" content="Siwar Taktak">
 
-  <!-- Favicons -->
-  <link href="assets/img/favicon.png" rel="icon">
+  <link rel="icon" href="assets/img/favicon.png">
 
-  <!-- Google Fonts -->
+  <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
-    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
 
-  <!-- Vendor CSS -->
+  <!-- Bootstrap -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet"
-    >
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
 
   <style>
     :root {
@@ -53,15 +46,15 @@
 
     body {
       margin: 0;
-      font-family: "DM Sans", sans-serif;
-      color: var(--dark);
       background: var(--cream);
+      color: var(--dark);
+      font-family: "DM Sans", sans-serif;
       line-height: 1.7;
     }
 
-    h1, h2, h3, h4, h5 {
-      font-family: "Playfair Display", serif;
+    h1, h2, h3, h4 {
       color: var(--dark);
+      font-family: "Playfair Display", serif;
       line-height: 1.2;
     }
 
@@ -75,10 +68,6 @@
       color: var(--brown);
     }
 
-    img {
-      max-width: 100%;
-    }
-
     .section {
       padding: 95px 0;
     }
@@ -88,14 +77,14 @@
     }
 
     .section-heading {
-      margin-bottom: 48px;
+      margin-bottom: 45px;
     }
 
     .section-eyebrow {
       display: inline-block;
       margin-bottom: 12px;
       color: var(--green);
-      font-size: 0.78rem;
+      font-size: .78rem;
       font-weight: 700;
       letter-spacing: 2px;
       text-transform: uppercase;
@@ -108,12 +97,13 @@
     }
 
     .section-heading p {
-      max-width: 680px;
+      max-width: 700px;
       margin: 0;
       color: var(--muted);
     }
 
-    .btn-main {
+    .btn-main,
+    .btn-outline-main {
       display: inline-flex;
       align-items: center;
       justify-content: center;
@@ -121,11 +111,14 @@
       padding: 12px 22px;
       border: 1px solid var(--green);
       border-radius: 5px;
-      background: var(--green);
-      color: var(--cream);
-      font-size: 0.93rem;
+      font-size: .93rem;
       font-weight: 600;
       transition: var(--transition);
+    }
+
+    .btn-main {
+      background: var(--green);
+      color: var(--cream);
     }
 
     .btn-main:hover {
@@ -136,17 +129,8 @@
     }
 
     .btn-outline-main {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 9px;
-      padding: 12px 22px;
-      border: 1px solid var(--green);
-      border-radius: 5px;
+      background: transparent;
       color: var(--green);
-      font-size: 0.93rem;
-      font-weight: 600;
-      transition: var(--transition);
     }
 
     .btn-outline-main:hover {
@@ -160,8 +144,8 @@
       position: sticky;
       top: 0;
       z-index: 1000;
-      background: rgba(247, 243, 224, 0.96);
       border-bottom: 1px solid var(--border);
+      background: rgba(247, 243, 224, .96);
       backdrop-filter: blur(12px);
     }
 
@@ -181,14 +165,13 @@
     }
 
     .navbar-nav .nav-link {
-      padding: 10px 13px !important;
+      padding: 10px 12px !important;
       color: var(--brown);
-      font-size: 0.91rem;
+      font-size: .9rem;
       font-weight: 600;
     }
 
-    .navbar-nav .nav-link:hover,
-    .navbar-nav .nav-link.active {
+    .navbar-nav .nav-link:hover {
       color: var(--green);
     }
 
@@ -205,7 +188,7 @@
       min-height: 650px;
       display: flex;
       align-items: center;
-      padding: 90px 0;
+      padding: 85px 0;
       overflow: hidden;
     }
 
@@ -216,7 +199,7 @@
     .hero-kicker {
       margin-bottom: 18px;
       color: var(--green);
-      font-size: 0.82rem;
+      font-size: .82rem;
       font-weight: 700;
       letter-spacing: 2px;
       text-transform: uppercase;
@@ -224,7 +207,7 @@
 
     .hero h1 {
       margin-bottom: 22px;
-      font-size: clamp(3rem, 7vw, 5.3rem);
+      font-size: clamp(3rem, 7vw, 5.2rem);
       font-weight: 700;
       letter-spacing: -1.5px;
     }
@@ -243,7 +226,7 @@
     .hero-location {
       margin-top: 23px;
       color: var(--muted);
-      font-size: 0.94rem;
+      font-size: .94rem;
     }
 
     .hero-location i {
@@ -273,43 +256,57 @@
       position: relative;
       z-index: 1;
       width: 100%;
-      max-height: 460px;
+      max-height: 470px;
       border-radius: 12px;
       object-fit: cover;
       box-shadow: var(--shadow);
     }
 
     /* About */
+    .about-photo-wrap {
+      position: relative;
+      max-width: 420px;
+      margin: 0 auto;
+    }
+
+    .about-photo {
+      width: 100%;
+      max-height: 480px;
+      border-radius: 10px;
+      object-fit: cover;
+      box-shadow: var(--shadow);
+    }
+
     .about-copy p {
-      color: var(--brown);
       margin-bottom: 17px;
+      color: var(--brown);
     }
 
     .about-highlight {
-      margin-top: 28px;
-      padding: 23px;
+      margin-top: 25px;
+      padding: 22px;
       border-left: 4px solid var(--green);
-      background: rgba(60, 104, 73, 0.07);
+      background: rgba(60, 104, 73, .07);
       color: var(--brown);
     }
 
     .about-facts {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
-      gap: 15px;
-      margin-top: 28px;
+      gap: 13px;
+      margin-top: 25px;
     }
 
     .fact-item {
-      padding: 18px;
+      padding: 17px;
       border: 1px solid var(--border);
       border-radius: 7px;
-      background: rgba(255, 255, 255, 0.35);
+      background: rgba(255, 255, 255, .35);
     }
 
     .fact-item i {
       display: block;
-      margin-bottom: 8px;
+      margin-bottom: 7px;
       color: var(--green);
       font-size: 1.3rem;
     }
@@ -321,16 +318,16 @@
 
     .fact-item span {
       color: var(--muted);
-      font-size: 0.88rem;
+      font-size: .85rem;
     }
 
     /* Skills */
     .skill-card {
       height: 100%;
-      padding: 25px;
+      padding: 24px;
       border: 1px solid var(--border);
       border-radius: 9px;
-      background: rgba(255, 255, 255, 0.4);
+      background: rgba(255, 255, 255, .4);
       transition: var(--transition);
     }
 
@@ -346,7 +343,7 @@
       height: 45px;
       align-items: center;
       justify-content: center;
-      margin-bottom: 17px;
+      margin-bottom: 16px;
       border-radius: 8px;
       background: var(--light-green);
       color: var(--green);
@@ -354,9 +351,9 @@
     }
 
     .skill-card h3 {
-      margin-bottom: 15px;
+      margin-bottom: 14px;
       font-family: "DM Sans", sans-serif;
-      font-size: 1.05rem;
+      font-size: 1.04rem;
       font-weight: 700;
     }
 
@@ -368,11 +365,11 @@
 
     .skill-tags span {
       padding: 6px 10px;
-      border: 1px solid rgba(60, 104, 73, 0.18);
+      border: 1px solid rgba(60, 104, 73, .18);
       border-radius: 4px;
-      background: rgba(60, 104, 73, 0.06);
+      background: rgba(60, 104, 73, .06);
       color: var(--brown);
-      font-size: 0.81rem;
+      font-size: .81rem;
     }
 
     /* Projects */
@@ -381,7 +378,7 @@
       overflow: hidden;
       border: 1px solid var(--border);
       border-radius: 9px;
-      background: rgba(255, 255, 255, 0.48);
+      background: rgba(255, 255, 255, .48);
       transition: var(--transition);
     }
 
@@ -391,11 +388,11 @@
     }
 
     .project-image {
-      width: 100%;
-      height: 225px;
       display: block;
-      object-fit: cover;
+      width: 100%;
+      height: 230px;
       background: var(--light-green);
+      object-fit: cover;
     }
 
     .project-content {
@@ -406,9 +403,9 @@
       display: inline-block;
       margin-bottom: 10px;
       color: var(--green);
-      font-size: 0.73rem;
+      font-size: .73rem;
       font-weight: 700;
-      letter-spacing: 1.2px;
+      letter-spacing: 1.1px;
       text-transform: uppercase;
     }
 
@@ -422,14 +419,14 @@
       min-height: 72px;
       margin-bottom: 15px;
       color: var(--muted);
-      font-size: 0.93rem;
+      font-size: .93rem;
     }
 
     .project-points {
       padding-left: 19px;
       margin: 0 0 18px;
       color: var(--brown);
-      font-size: 0.9rem;
+      font-size: .9rem;
     }
 
     .project-points li {
@@ -440,7 +437,7 @@
       display: inline-flex;
       align-items: center;
       gap: 7px;
-      font-size: 0.9rem;
+      font-size: .9rem;
       font-weight: 700;
     }
 
@@ -448,15 +445,15 @@
       display: inline-block;
       margin-top: 5px;
       color: var(--muted);
-      font-size: 0.82rem;
+      font-size: .82rem;
       font-style: italic;
     }
 
-    /* Experience and education */
+    /* Timeline */
     .timeline {
       position: relative;
       padding-left: 28px;
-      border-left: 2px solid rgba(60, 104, 73, 0.28);
+      border-left: 2px solid rgba(60, 104, 73, .28);
     }
 
     .timeline-item {
@@ -483,9 +480,8 @@
     .timeline-date {
       margin-bottom: 7px;
       color: var(--green);
-      font-size: 0.83rem;
+      font-size: .83rem;
       font-weight: 700;
-      letter-spacing: 0.5px;
     }
 
     .timeline-item h3 {
@@ -504,7 +500,7 @@
     .timeline-item p,
     .timeline-item li {
       color: var(--muted);
-      font-size: 0.93rem;
+      font-size: .93rem;
     }
 
     .timeline-item ul {
@@ -515,35 +511,52 @@
     /* Certifications */
     .cert-card {
       height: 100%;
+      display: flex;
+      flex-direction: column;
       padding: 23px;
       border: 1px solid var(--border);
       border-radius: 8px;
-      background: rgba(255, 255, 255, 0.4);
+      background: rgba(255, 255, 255, .4);
+      transition: var(--transition);
+    }
+
+    .cert-card:hover {
+      border-color: var(--green);
+      box-shadow: var(--shadow);
+      transform: translateY(-3px);
+    }
+
+    .cert-icon {
+      display: inline-flex;
+      width: 42px;
+      height: 42px;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 15px;
+      border-radius: 8px;
+      background: var(--light-green);
+      color: var(--green);
+      font-size: 1.2rem;
     }
 
     .cert-card h3 {
       margin-bottom: 8px;
       font-family: "DM Sans", sans-serif;
-      font-size: 1.02rem;
+      font-size: 1rem;
       font-weight: 700;
     }
 
     .cert-card p {
-      margin-bottom: 14px;
+      flex-grow: 1;
+      margin-bottom: 16px;
       color: var(--muted);
-      font-size: 0.88rem;
+      font-size: .87rem;
     }
 
-    .cert-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 9px;
-    }
-
-    .cert-actions .btn-outline-main,
-    .cert-actions .btn-main {
-      padding: 8px 12px;
-      font-size: 0.82rem;
+    .cert-card .btn-outline-main {
+      align-self: flex-start;
+      padding: 8px 13px;
+      font-size: .82rem;
     }
 
     /* Languages */
@@ -551,7 +564,7 @@
       padding: 19px;
       border: 1px solid var(--border);
       border-radius: 7px;
-      background: rgba(255, 255, 255, 0.4);
+      background: rgba(255, 255, 255, .4);
     }
 
     .language-card strong {
@@ -561,7 +574,7 @@
 
     .language-card span {
       color: var(--muted);
-      font-size: 0.9rem;
+      font-size: .9rem;
     }
 
     /* Resume */
@@ -580,7 +593,7 @@
     .resume-panel p {
       max-width: 650px;
       margin-bottom: 23px;
-      color: rgba(247, 243, 224, 0.86);
+      color: rgba(247, 243, 224, .86);
     }
 
     .resume-panel .btn-main {
@@ -601,7 +614,7 @@
       padding: 25px;
       border: 1px solid var(--border);
       border-radius: 8px;
-      background: rgba(255, 255, 255, 0.4);
+      background: rgba(255, 255, 255, .4);
     }
 
     .contact-info-card i {
@@ -658,20 +671,20 @@
       padding: 28px;
       border: 1px solid var(--border);
       border-radius: 8px;
-      background: rgba(255, 255, 255, 0.4);
+      background: rgba(255, 255, 255, .4);
     }
 
     .form-control {
       padding: 12px 14px;
       border: 1px solid var(--border);
       border-radius: 5px;
-      background: rgba(255, 255, 255, 0.65);
+      background: rgba(255, 255, 255, .65);
       color: var(--dark);
     }
 
     .form-control:focus {
       border-color: var(--green);
-      box-shadow: 0 0 0 0.2rem rgba(60, 104, 73, 0.12);
+      box-shadow: 0 0 0 .2rem rgba(60, 104, 73, .12);
     }
 
     /* Footer */
@@ -679,13 +692,9 @@
       padding: 25px 0;
       border-top: 1px solid var(--border);
       background: var(--dark);
-      color: rgba(247, 243, 224, 0.75);
+      color: rgba(247, 243, 224, .75);
       text-align: center;
-      font-size: 0.88rem;
-    }
-
-    .site-footer a {
-      color: var(--cream);
+      font-size: .88rem;
     }
 
     /* Back to top */
@@ -747,7 +756,7 @@
 
       .hero-image-wrap {
         max-width: 260px;
-        margin-top: 45px;
+        margin-top: 40px;
       }
 
       .about-facts {
@@ -773,7 +782,7 @@
 
 <body>
 
-  <!-- Header -->
+  <!-- ================= HEADER ================= -->
   <header class="site-header">
     <nav class="navbar navbar-expand-lg container">
       <a class="navbar-brand" href="#home">Siwar<span>.</span></a>
@@ -787,7 +796,7 @@
       <div class="collapse navbar-collapse" id="mainNavbar">
         <ul class="navbar-nav ms-auto align-items-lg-center">
           <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
-          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About Me</a></li>
           <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
           <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
           <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
@@ -801,12 +810,14 @@
 
   <main>
 
-    <!-- Hero -->
+    <!-- ================= HERO ================= -->
     <section id="home" class="hero">
       <div class="container">
         <div class="row align-items-center g-5">
+
           <div class="col-lg-7">
             <div class="hero-content">
+
               <div class="hero-kicker">Computer Science Engineer</div>
 
               <h1>Siwar <span>Taktak</span></h1>
@@ -817,10 +828,13 @@
               </p>
 
               <div class="d-flex flex-wrap gap-3">
-                <a href="#projects" class="btn-main">
+                <a href="https://siwar-taktak-portfolio.netlify.app/#projects"
+                   class="btn-main">
                   Explore my work <i class="bi bi-arrow-up-right"></i>
                 </a>
-                <a href="assets/docs/Siwar_Taktak.pdf" class="btn-outline-main" target="_blank" rel="noopener">
+
+                <a href="assets/docs/Siwar_Taktak.pdf"
+                   class="btn-outline-main" target="_blank" rel="noopener">
                   View CV <i class="bi bi-file-earmark-pdf"></i>
                 </a>
               </div>
@@ -829,34 +843,51 @@
                 <i class="bi bi-geo-alt"></i>
                 Based in <strong>Germany</strong> · Open to junior opportunities across Germany and Europe.
               </p>
+
             </div>
           </div>
 
           <div class="col-lg-5">
             <div class="hero-image-wrap">
-              <img src="assets/img/profile/siwaar_gith.jpeg"
+              <img
+                src="assets/img/profile/gradu_siwar.jpeg"
                 class="hero-image"
-                alt="Portrait of Siwar Taktak">
+                alt="Siwar Taktak"
+                loading="eager">
             </div>
           </div>
+
         </div>
       </div>
     </section>
 
-    <!-- About -->
+    <!-- ================= ABOUT ================= -->
     <section id="about" class="section section-alt">
       <div class="container">
+
         <div class="section-heading">
           <span class="section-eyebrow">A little about me</span>
           <h2>About Me</h2>
           <p>
-            A computer science engineer interested in building technology that is useful,
-            thoughtful, and grounded in real-world needs.
+            A computer science engineer interested in building technology that is
+            useful, thoughtful, and grounded in real-world needs.
           </p>
         </div>
 
-        <div class="row g-5 align-items-start">
+        <div class="row align-items-center g-5">
+
+          <div class="col-lg-5">
+            <div class="about-photo-wrap">
+              <img
+                src="assets/img/profile/siwaar_gith.jpeg"
+                class="about-photo"
+                alt="Siwar Taktak during her studies and technical journey"
+                loading="lazy">
+            </div>
+          </div>
+
           <div class="col-lg-7 about-copy">
+
             <p>
               I recently completed my Engineering Degree in Computer Science,
               specializing in Data Science and Artificial Intelligence at ESPRIT
@@ -882,10 +913,9 @@
               I enjoy learning quickly, asking the right questions, and connecting
               analytical thinking with practical software solutions.
             </div>
-          </div>
 
-          <div class="col-lg-5">
             <div class="about-facts">
+
               <div class="fact-item">
                 <i class="bi bi-mortarboard"></i>
                 <strong>Engineering Degree</strong>
@@ -909,15 +939,17 @@
                 <strong>Multilingual</strong>
                 <span>Arabic, French, English, German</span>
               </div>
+
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Skills -->
+    <!-- ================= SKILLS ================= -->
     <section id="skills" class="section">
       <div class="container">
+
         <div class="section-heading">
           <span class="section-eyebrow">My technical toolkit</span>
           <h2>Skills & Technologies</h2>
@@ -962,10 +994,10 @@
                 <span>BERTopic</span>
                 <span>NLP</span>
                 <span>Embeddings</span>
-                <span>Model Evaluation</span>
                 <span>Ollama</span>
                 <span>Pandas</span>
                 <span>NumPy</span>
+                <span>Model Evaluation</span>
               </div>
             </div>
           </div>
@@ -1087,9 +1119,10 @@
       </div>
     </section>
 
-    <!-- Projects -->
+    <!-- ================= PROJECTS ================= -->
     <section id="projects" class="section section-alt">
       <div class="container">
+
         <div class="section-heading">
           <span class="section-eyebrow">Selected work</span>
           <h2>Projects</h2>
@@ -1104,6 +1137,7 @@
           <!-- Project 1 -->
           <div class="col-lg-6">
             <article class="project-card">
+
               <img
                 src="https://images.unsplash.com/photo-1558655146-d09347e92766?auto=format&fit=crop&w=1200&q=85"
                 class="project-image"
@@ -1135,6 +1169,7 @@
           <!-- Project 2 -->
           <div class="col-lg-6">
             <article class="project-card">
+
               <img
                 src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=1200&q=85"
                 class="project-image"
@@ -1153,12 +1188,12 @@
 
                 <ul class="project-points">
                   <li>Built and deployed two Streamlit applications, reaching 300+ users and a 4.6/5 user rating.</li>
-                  <li>Implemented CV-job matching and rejection analysis features, with reported matching and analysis results of 85% and 78% respectively.</li>
+                  <li>Implemented CV-job matching and rejection analysis features, with reported results of 85% and 78% respectively.</li>
                 </ul>
 
                 <a class="project-link"
-                  href="https://github.com/Siwartaktak/smart-cv-tailor-analyzer.git"
-                  target="_blank" rel="noopener">
+                   href="https://github.com/Siwartaktak/smart-cv-tailor-analyzer.git"
+                   target="_blank" rel="noopener">
                   View source code <i class="bi bi-github"></i>
                 </a>
               </div>
@@ -1168,6 +1203,7 @@
           <!-- Project 3 -->
           <div class="col-lg-6">
             <article class="project-card">
+
               <img
                 src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1200&q=85"
                 class="project-image"
@@ -1199,6 +1235,7 @@
           <!-- Project 4 -->
           <div class="col-lg-6">
             <article class="project-card">
+
               <img
                 src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1200&q=85"
                 class="project-image"
@@ -1225,6 +1262,7 @@
           <!-- Project 5 -->
           <div class="col-lg-6">
             <article class="project-card">
+
               <img
                 src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=85"
                 class="project-image"
@@ -1253,9 +1291,10 @@
       </div>
     </section>
 
-    <!-- Experience -->
+    <!-- ================= EXPERIENCE ================= -->
     <section id="experience" class="section">
       <div class="container">
+
         <div class="section-heading">
           <span class="section-eyebrow">Where I've contributed</span>
           <h2>Professional Experience</h2>
@@ -1309,9 +1348,10 @@
       </div>
     </section>
 
-    <!-- Education -->
+    <!-- ================= EDUCATION ================= -->
     <section id="education" class="section section-alt">
       <div class="container">
+
         <div class="section-heading">
           <span class="section-eyebrow">Academic background</span>
           <h2>Education</h2>
@@ -1325,9 +1365,7 @@
             <span class="timeline-company">
               ESPRIT – Private Higher School of Engineering and Technology · Tunisia
             </span>
-            <p>
-              Specialization in Data Science & Artificial Intelligence.
-            </p>
+            <p>Specialization in Data Science & Artificial Intelligence.</p>
             <ul>
               <li>Academic ranking: Top 5% of the class.</li>
               <li>Final-year project: 18.85/20 (Excellent).</li>
@@ -1356,71 +1394,172 @@
       </div>
     </section>
 
-    <!-- Certifications -->
+    <!-- ================= CERTIFICATIONS ================= -->
     <section id="certifications" class="section">
       <div class="container">
+
         <div class="section-heading">
           <span class="section-eyebrow">Continuous learning</span>
           <h2>Certifications & Training</h2>
           <p>
-            Selected courses and certifications in artificial intelligence,
-            cloud foundations, deep learning, and software technologies.
+            Selected certifications and courses in artificial intelligence,
+            deep learning, cloud foundations, software technologies, and professional development.
           </p>
         </div>
 
         <div class="row g-4">
 
+          <!-- 1 -->
           <div class="col-md-6 col-lg-4">
             <div class="cert-card">
-              <h3>LLM Engineering & AI Agent Courses</h3>
+              <i class="bi bi-patch-check cert-icon"></i>
+              <h3>LLM Engineering in Practice: Streamlit and OpenAI</h3>
               <p>365 Data Science · November 2026</p>
-              <div class="cert-actions">
-                <a class="btn-outline-main"
-                  href="assets/certificates/ai-agents-architecture-ceritf.pdf"
-                  target="_blank" rel="noopener">
-                  <i class="bi bi-file-earmark-pdf"></i> AI Agents Architecture
-                </a>
-                <a class="btn-main"
-                  href="assets/certificates/ai-agents-in-practice-certif.pdf"
-                  target="_blank" rel="noopener">
-                  <i class="bi bi-file-earmark-pdf"></i> AI Agents in Practice
-                </a>
-              </div>
+              <a class="btn-outline-main"
+                 href="assets/certificates/llm-engineering-in-practice.pdf"
+                 target="_blank" rel="noopener">
+                <i class="bi bi-file-earmark-pdf"></i> View Certificate
+              </a>
             </div>
           </div>
 
+          <!-- 2 -->
           <div class="col-md-6 col-lg-4">
             <div class="cert-card">
-              <h3>Fundamentals of Deep Learning</h3>
-              <p>NVIDIA · October 2025</p>
+              <i class="bi bi-patch-check cert-icon"></i>
+              <h3>AI Agents Architecture</h3>
+              <p>365 Data Science · November 2026</p>
+              <a class="btn-outline-main"
+                 href="assets/certificates/ai-agents-architecture-ceritf.pdf"
+                 target="_blank" rel="noopener">
+                <i class="bi bi-file-earmark-pdf"></i> View Certificate
+              </a>
             </div>
           </div>
 
+          <!-- 3 -->
           <div class="col-md-6 col-lg-4">
             <div class="cert-card">
+              <i class="bi bi-patch-check cert-icon"></i>
+              <h3>AI Agents in Practice</h3>
+              <p>365 Data Science · November 2026</p>
+              <a class="btn-outline-main"
+                 href="assets/certificates/ai-agents-in-practice-certif.pdf"
+                 target="_blank" rel="noopener">
+                <i class="bi bi-file-earmark-pdf"></i> View Certificate
+              </a>
+            </div>
+          </div>
+
+          <!-- 4 -->
+          <div class="col-md-6 col-lg-4">
+            <div class="cert-card">
+              <i class="bi bi-patch-check cert-icon"></i>
               <h3>Building Transformer-Based NLP Applications</h3>
               <p>Hugging Face · October 2025</p>
+              <a class="btn-outline-main"
+                 href="assets/certificates/building-transformer-based-nlp-applications.pdf"
+                 target="_blank" rel="noopener">
+                <i class="bi bi-file-earmark-pdf"></i> View Certificate
+              </a>
             </div>
           </div>
 
+          <!-- 5 -->
           <div class="col-md-6 col-lg-4">
             <div class="cert-card">
+              <i class="bi bi-patch-check cert-icon"></i>
+              <h3>Fundamentals of Deep Learning</h3>
+              <p>NVIDIA · October 2025</p>
+              <a class="btn-outline-main"
+                 href="assets/certificates/fundamentals-of-deep-learning.pdf"
+                 target="_blank" rel="noopener">
+                <i class="bi bi-file-earmark-pdf"></i> View Certificate
+              </a>
+            </div>
+          </div>
+
+          <!-- 6 -->
+          <div class="col-md-6 col-lg-4">
+            <div class="cert-card">
+              <i class="bi bi-patch-check cert-icon"></i>
               <h3>AWS Academy Cloud Foundations</h3>
               <p>AWS Academy · October 2025</p>
+              <a class="btn-outline-main"
+                 href="assets/certificates/aws-academy-cloud-foundations.pdf"
+                 target="_blank" rel="noopener">
+                <i class="bi bi-file-earmark-pdf"></i> View Certificate
+              </a>
             </div>
           </div>
 
+          <!-- 7 -->
           <div class="col-md-6 col-lg-4">
             <div class="cert-card">
-              <h3>Docker, RAG & Kubernetes Training</h3>
+              <i class="bi bi-patch-check cert-icon"></i>
+              <h3>Introduction to Docker</h3>
               <p>DataScientist.fr · February 2025</p>
+              <a class="btn-outline-main"
+                 href="assets/certificates/introduction-to-docker.pdf"
+                 target="_blank" rel="noopener">
+                <i class="bi bi-file-earmark-pdf"></i> View Certificate
+              </a>
             </div>
           </div>
 
+          <!-- 8 -->
           <div class="col-md-6 col-lg-4">
             <div class="cert-card">
-              <h3>Introduction to Cybersecurity</h3>
-              <p>Cisco · August 2025</p>
+              <i class="bi bi-patch-check cert-icon"></i>
+              <h3>RAG with LangChain</h3>
+              <p>DataScientist.fr · February 2025</p>
+              <a class="btn-outline-main"
+                 href="assets/certificates/rag-with-langchain.pdf"
+                 target="_blank" rel="noopener">
+                <i class="bi bi-file-earmark-pdf"></i> View Certificate
+              </a>
+            </div>
+          </div>
+
+          <!-- 9 -->
+          <div class="col-md-6 col-lg-4">
+            <div class="cert-card">
+              <i class="bi bi-patch-check cert-icon"></i>
+              <h3>Kubernetes Fundamentals</h3>
+              <p>DataScientist.fr · February 2025</p>
+              <a class="btn-outline-main"
+                 href="assets/certificates/kubernetes-fundamentals.pdf"
+                 target="_blank" rel="noopener">
+                <i class="bi bi-file-earmark-pdf"></i> View Certificate
+              </a>
+            </div>
+          </div>
+
+          <!-- 10 -->
+          <div class="col-md-6 col-lg-4">
+            <div class="cert-card">
+              <i class="bi bi-patch-check cert-icon"></i>
+              <h3>AI and Microsoft Technologies Conference</h3>
+              <p>NMTC · 2023 · MLOps and Autonomous Telecommunications</p>
+              <a class="btn-outline-main"
+                 href="assets/certificates/nmtc-ai-microsoft-technologies.pdf"
+                 target="_blank" rel="noopener">
+                <i class="bi bi-file-earmark-pdf"></i> View Certificate
+              </a>
+            </div>
+          </div>
+
+          <!-- 11 -->
+          <div class="col-md-6 col-lg-4">
+            <div class="cert-card">
+              <i class="bi bi-patch-check cert-icon"></i>
+              <h3>Emotional and Social Intelligence</h3>
+              <p>Coursera · December 2023</p>
+              <a class="btn-outline-main"
+                 href="assets/certificates/emotional-and-social-intelligence.pdf"
+                 target="_blank" rel="noopener">
+                <i class="bi bi-file-earmark-pdf"></i> View Certificate
+              </a>
             </div>
           </div>
 
@@ -1428,15 +1567,17 @@
       </div>
     </section>
 
-    <!-- Languages -->
+    <!-- ================= LANGUAGES ================= -->
     <section id="languages" class="section section-alt">
       <div class="container">
+
         <div class="section-heading">
           <span class="section-eyebrow">Communication</span>
           <h2>Languages</h2>
         </div>
 
         <div class="row g-3">
+
           <div class="col-6 col-md-3">
             <div class="language-card">
               <strong>Arabic</strong>
@@ -1464,15 +1605,18 @@
               <span>A2 · Currently learning</span>
             </div>
           </div>
+
         </div>
       </div>
     </section>
 
-    <!-- Resume -->
+    <!-- ================= RESUME ================= -->
     <section id="resume" class="section">
       <div class="container">
+
         <div class="resume-panel">
           <div class="row align-items-center g-4">
+
             <div class="col-lg-8">
               <h2>Want to know more about my experience?</h2>
               <p>
@@ -1483,18 +1627,20 @@
 
             <div class="col-lg-4 text-lg-end">
               <a href="assets/docs/Siwar_Taktak.pdf"
-                class="btn-main" target="_blank" rel="noopener">
+                 class="btn-main" target="_blank" rel="noopener">
                 View my CV <i class="bi bi-file-earmark-pdf"></i>
               </a>
             </div>
+
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Contact -->
+    <!-- ================= CONTACT ================= -->
     <section id="contact" class="section section-alt">
       <div class="container">
+
         <div class="section-heading">
           <span class="section-eyebrow">Get in touch</span>
           <h2>Contact</h2>
@@ -1505,6 +1651,7 @@
         </div>
 
         <div class="row g-4">
+
           <div class="col-lg-5">
             <div class="row g-3">
 
@@ -1544,12 +1691,12 @@
 
             <div class="social-links">
               <a href="https://www.linkedin.com/in/siwar-taktak-872b30220/"
-                target="_blank" rel="noopener" aria-label="LinkedIn">
+                 target="_blank" rel="noopener" aria-label="LinkedIn">
                 <i class="bi bi-linkedin"></i>
               </a>
 
               <a href="https://github.com/Siwartaktak"
-                target="_blank" rel="noopener" aria-label="GitHub">
+                 target="_blank" rel="noopener" aria-label="GitHub">
                 <i class="bi bi-github"></i>
               </a>
 
@@ -1561,7 +1708,9 @@
 
           <div class="col-lg-7">
             <form class="contact-form" id="contact-form">
+
               <div class="row g-3">
+
                 <div class="col-md-6">
                   <label for="name" class="form-label">Your name</label>
                   <input type="text" name="name" id="name"
@@ -1592,16 +1741,18 @@
                   </button>
                   <p id="form-status" class="mt-3 mb-0" role="status"></p>
                 </div>
+
               </div>
             </form>
           </div>
+
         </div>
       </div>
     </section>
 
   </main>
 
-  <!-- Footer -->
+  <!-- ================= FOOTER ================= -->
   <footer class="site-footer">
     <div class="container">
       <p class="mb-1">
@@ -1619,10 +1770,11 @@
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
   <script>
-    // Automatically update the copyright year.
-    document.getElementById("current-year").textContent = new Date().getFullYear();
+    // Current year
+    document.getElementById("current-year").textContent =
+      new Date().getFullYear();
 
-    // Back-to-top button.
+    // Back-to-top button
     const backToTop = document.getElementById("back-to-top");
 
     window.addEventListener("scroll", () => {
@@ -1633,17 +1785,18 @@
       }
     });
 
-    // Close the mobile navigation after selecting a section.
+    // Close mobile menu after selecting a section
     document.querySelectorAll(".navbar-nav .nav-link").forEach((link) => {
       link.addEventListener("click", () => {
         const navbar = document.getElementById("mainNavbar");
+
         if (navbar.classList.contains("show")) {
           bootstrap.Collapse.getOrCreateInstance(navbar).hide();
         }
       });
     });
 
-    // Contact form: retains the existing Formspree endpoint.
+    // Contact form - existing Formspree endpoint
     const contactForm = document.getElementById("contact-form");
     const formStatus = document.getElementById("form-status");
     const submitButton = document.getElementById("submit-button");
@@ -1652,7 +1805,9 @@
       event.preventDefault();
 
       submitButton.disabled = true;
-      submitButton.innerHTML = 'Sending... <i class="bi bi-hourglass-split"></i>';
+      submitButton.innerHTML =
+        'Sending... <i class="bi bi-hourglass-split"></i>';
+
       formStatus.textContent = "";
 
       try {
@@ -1665,19 +1820,25 @@
         });
 
         if (response.ok) {
-          formStatus.textContent = "Thank you! Your message has been sent.";
+          formStatus.textContent =
+            "Thank you! Your message has been sent.";
           formStatus.style.color = "#3c6849";
           contactForm.reset();
         } else {
-          formStatus.textContent = "Something went wrong. Please email me directly.";
+          formStatus.textContent =
+            "Something went wrong. Please email me directly.";
           formStatus.style.color = "#9b3d32";
         }
+
       } catch (error) {
-        formStatus.textContent = "Unable to send your message. Please email me directly.";
+        formStatus.textContent =
+          "Unable to send your message. Please email me directly.";
         formStatus.style.color = "#9b3d32";
+
       } finally {
         submitButton.disabled = false;
-        submitButton.innerHTML = 'Send message <i class="bi bi-send"></i>';
+        submitButton.innerHTML =
+          'Send message <i class="bi bi-send"></i>';
       }
     });
   </script>
